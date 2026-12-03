@@ -1,0 +1,107 @@
+<!doctype html>
+<html lang="en-GB">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Updates and troubleshooting · AudioRoute Guide</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header class="top">
+  <a class="brand" href="../">AudioRoute</a>
+  <span class="crumb"><a href="./">Guide</a></span>
+  <button class="menu" aria-expanded="false" aria-controls="contents" onclick="var n=document.body.classList.toggle('open');this.setAttribute('aria-expanded',n)">Contents</button>
+</header>
+<div class="wrap">
+<nav id="contents" aria-label="Guide contents"><ol>
+<li><a href="./">Getting started</a></li>
+<li><a href="recording.html">Recording</a></li>
+<li><a href="recordings.html">Transcripts and people</a></li>
+<li><a href="notes.html">Notes</a></li>
+<li><a href="screenshots.html">Screenshots</a></li>
+<li><a href="sharing.html">Saving and sharing</a></li>
+<li><a href="library.html">Your library</a></li>
+<li><a href="people.html">People and voices</a></li>
+<li><a href="other-macs.html">More than one Mac</a></li>
+<li><a href="settings.html">Settings</a></li>
+<li><a href="help.html" aria-current="page">Updates and troubleshooting</a></li>
+<li><a href="whats-new.html">What&#x27;s new</a></li>
+</ol></nav>
+<main>
+<h1>Updates and troubleshooting</h1>
+<p class="lead">Keeping AudioRoute up to date, what to do when something isn't right, and every keyboard shortcut.</p>
+<h2 id="updates">Updates</h2>
+<!-- picture “updates” not taken yet -->
+<p>Choose <span class="ui">AudioRoute › Check for Updates…</span>. If there's a newer version, click <span class="ui">Install and Relaunch</span>: AudioRoute downloads it, checks it's signed the same way as your copy (so macOS keeps its permissions), swaps it in and opens again. Your recordings, people and settings are kept. If you're recording, the update waits until you've finished.</p>
+<p>AudioRoute also checks once a day by itself. Turn this off with <span class="ui">Check for updates automatically</span> in the same window. <span class="ui">Skip This Version</span> stops it offering one particular version.</p>
+
+<h3 id="updates-key">Where updates come from</h3>
+<p>AudioRoute's releases are private, so it needs one of these to find them:</p>
+<ul>
+  <li><strong>An updates key.</strong> If you were given one, click <span class="ui">Add Updates Key…</span> in the update window and paste it. It only lets AudioRoute download new versions, and is kept on your Mac. If it expires, the window asks for a new one.</li>
+  <li><strong>Your other Mac</strong>, if this Mac has <a href="other-macs.html">joined its library</a>.</li>
+  <li><strong>GitHub</strong>, if the <code>gh</code> tool is installed and signed in on your Mac.</li>
+</ul>
+<p>With none of these, the window says it can't check, and links to the releases page.</p>
+
+<h2 id="problems">If something isn't right</h2>
+
+<h3>It isn't recording the other side of the call</h3>
+<p>Check AudioRoute is allowed to record system audio in <span class="ui">System Settings › Privacy &amp; Security</span>. If you set up a recording with a single app as a source, make sure it's the app the call is in (for a Google Meet call, your browser).</p>
+
+<h3>My lines include things the other person said</h3>
+<p>That's echo from your speakers. Turn on <span class="ui">Remove the call's echo from your microphone</span> in <span class="ui">Settings › Recording</span>, use your Mac's default microphone, or wear headphones. Lines that only repeat the other side are hidden in the transcript; see <a href="recordings.html#echo">Echo lines</a>.</p>
+
+<h3>The wrong person is named</h3>
+<p>Right-click the line and choose <span class="ui">Said By</span>, or click the name at the top of the recording to rename them. See <a href="recordings.html#fix-who">Fixing who said a line</a>. If two entries are the same person, use <span class="ui">Same Person As</span>.</p>
+
+<h3>Names are spelled wrong</h3>
+<p>Add them in <span class="ui">Settings › Transcription › Words and names</span>, make sure Parakeet is the recogniser, then choose <span class="ui">More › Transcribe Again</span>.</p>
+
+<h3>Notes won't write</h3>
+<p>The notes area says why. Usually: Apple Intelligence isn't turned on, Ollama isn't running, there's no Claude API key, or Claude Code isn't installed, signed in, or has reached its usage limit. Choose another AI under <span class="ui">Using</span>, or fix it in <span class="ui">Settings › AI</span>.</p>
+
+<h3>A recording is taking a long time</h3>
+<p>The getting-ready screen shows how long each step usually takes on your Mac, and says if a step is taking longer than usual. <span class="ui">Cancel</span> stops it and opens the recording, which is already saved; anything not done can be done from its page. <span class="ui">Stop All Processing</span> (<kbd>⇧</kbd><kbd>⌘</kbd><kbd>.</kbd>) stops everything AudioRoute is working on, but never a recording in progress.</p>
+
+<h3>A model download failed</h3>
+<p>Click <span class="ui">Retry</span>, or choose <span class="ui">AudioRoute › Download Models…</span> later. Until Parakeet is downloaded, Apple's recogniser is used.</p>
+
+<h3>macOS shows the microphone as in use</h3>
+<p>AudioRoute only listens while you're setting up a recording or recording. Go back to the New Recording page, or close the window, and it stops.</p>
+
+<h3 id="activity-log">The activity log</h3>
+<p><span class="ui">View › Activity Log</span> (<kbd>⌥</kbd><kbd>⌘</kbd><kbd>L</kbd>) lists everything AudioRoute has done: transcribing, voices, and every request to an AI, with how long it took and whether it worked. It's the first place to look when something went wrong, and useful to share when asking for help.</p>
+
+<h2 id="shortcuts">Keyboard shortcuts</h2>
+<table>
+  <tr><th>Keys</th><th>What they do</th></tr>
+  <tr><td><kbd>⌘</kbd><kbd>R</kbd></td><td>Start or stop recording</td></tr>
+  <tr><td><kbd>⇧</kbd><kbd>⌘</kbd><kbd>R</kbd></td><td>Pause or resume recording</td></tr>
+  <tr><td><kbd>⇧</kbd><kbd>⌘</kbd><kbd>S</kbd></td><td>Take a screenshot while recording</td></tr>
+  <tr><td><kbd>⇧</kbd><kbd>⌘</kbd><kbd>M</kbd></td><td>Switch between the mini window and the full window while recording</td></tr>
+  <tr><td><kbd>Space</kbd></td><td>Play or pause</td></tr>
+  <tr><td><kbd>←</kbd> <kbd>→</kbd></td><td>Back or forward 10 seconds</td></tr>
+  <tr><td><kbd>[</kbd> <kbd>]</kbd></td><td>Previous or next image, in the Images tab</td></tr>
+  <tr><td><kbd>⌘</kbd><kbd>F</kbd></td><td>Search</td></tr>
+  <tr><td><kbd>⇧</kbd><kbd>⌘</kbd><kbd>K</kbd></td><td>To Check</td></tr>
+  <tr><td><kbd>⇧</kbd><kbd>⌘</kbd><kbd>V</kbd></td><td>Voice map</td></tr>
+  <tr><td><kbd>⌥</kbd><kbd>⌘</kbd><kbd>L</kbd></td><td>Activity log</td></tr>
+  <tr><td><kbd>⇧</kbd><kbd>⌘</kbd><kbd>.</kbd></td><td>Stop all processing</td></tr>
+  <tr><td><kbd>⌘</kbd><kbd>,</kbd></td><td>Settings</td></tr>
+  <tr><td><kbd>⌘</kbd><kbd>?</kbd></td><td>This guide</td></tr>
+</table>
+
+<h2 id="stored">Where things are kept</h2>
+<table>
+  <tr><td>Recordings, people and voices</td><td><code>Music/AudioRoute</code> in your home folder, or the folder chosen in <span class="ui">Settings › General</span></td></tr>
+  <tr><td>Your prompts, keys and settings</td><td><code>Library/Application Support/AudioRoute</code></td></tr>
+  <tr><td>Speech and voice models</td><td><code>Library/Application Support/FluidAudio</code></td></tr>
+  <tr><td>Activity log</td><td><code>Library/Logs/AudioRoute</code></td></tr>
+</table>
+<p>Keys for Claude, Google and updates are stored encrypted on your Mac, and never leave it except to the service they're for.</p>
+<footer class="pager"><a class="prev" href="settings.html">← Settings</a><a class="next" href="whats-new.html">What&#x27;s new →</a></footer>
+</main>
+</div>
+</body>
+</html>

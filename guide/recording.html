@@ -1,0 +1,110 @@
+<!doctype html>
+<html lang="en-GB">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Recording · AudioRoute Guide</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header class="top">
+  <a class="brand" href="../">AudioRoute</a>
+  <span class="crumb"><a href="./">Guide</a></span>
+  <button class="menu" aria-expanded="false" aria-controls="contents" onclick="var n=document.body.classList.toggle('open');this.setAttribute('aria-expanded',n)">Contents</button>
+</header>
+<div class="wrap">
+<nav id="contents" aria-label="Guide contents"><ol>
+<li><a href="./">Getting started</a></li>
+<li><a href="recording.html" aria-current="page">Recording</a></li>
+<li><a href="recordings.html">Transcripts and people</a></li>
+<li><a href="notes.html">Notes</a></li>
+<li><a href="screenshots.html">Screenshots</a></li>
+<li><a href="sharing.html">Saving and sharing</a></li>
+<li><a href="library.html">Your library</a></li>
+<li><a href="people.html">People and voices</a></li>
+<li><a href="other-macs.html">More than one Mac</a></li>
+<li><a href="settings.html">Settings</a></li>
+<li><a href="help.html">Updates and troubleshooting</a></li>
+<li><a href="whats-new.html">What&#x27;s new</a></li>
+</ol></nav>
+<main>
+<h1>Recording</h1>
+<p class="lead">Two ways to start: Just record for anything at all, or choose what you're recording so AudioRoute knows who to expect and what to do afterwards.</p>
+<!-- picture “start” not taken yet -->
+
+<h2 id="just-record">Just record</h2>
+<p>Press <kbd>⌘</kbd><kbd>R</kbd> or click the red button. AudioRoute records your microphone and all the sound your Mac plays, each on its own track, so it works for almost anything: a video call in any app, a call on speaker, a podcast, a meeting in the room.</p>
+<p>You decide what to do with it when you stop (see <a href="#when-you-stop">When you stop</a>).</p>
+
+<h2 id="styles">Choosing what you're recording</h2>
+<p>Below Just record are four kinds of recording. Each one fills in what to record, who to expect and what happens afterwards, so a meeting can have its minutes waiting for you the moment it ends.</p>
+<table>
+  <tr><th>Kind</th><th>Records</th><th>Afterwards</th></tr>
+  <tr><td>1:1 meeting</td><td>Your mic and all Mac sound, you and one other person</td><td>Transcript and meeting minutes with actions</td></tr>
+  <tr><td>Group meeting</td><td>Your mic and all Mac sound, you and several people</td><td>Transcript and meeting minutes with actions</td></tr>
+  <tr><td>Mac audio only</td><td>Just what your Mac plays, such as a video or podcast</td><td>Transcript and a quick summary</td></tr>
+  <tr><td>Voice note</td><td>Just you, on your mic</td><td>Transcript and a quick summary</td></tr>
+</table>
+<p>Click one to open <strong>Set up</strong>, where you can change anything before you start. <span class="ui">Start from scratch</span> opens Set up with nothing filled in.</p>
+
+<h3 id="set-up">Set up</h3>
+<!-- picture “setup” not taken yet -->
+<ul>
+  <li><strong>What is it?</strong> The kind of recording. Changing it fills in that kind's sources and steps.</li>
+  <li><strong>Sources and who's on each.</strong> Each thing being recorded, on its own track: your microphone, all Mac sound, a single app (such as your browser for a Google Meet call) or another microphone. Use the menu on a source to switch it, or <span class="ui">Add a source</span>. For each one, say how many people you expect and, if you know, who they are. Names you type are matched to people AudioRoute already knows.</li>
+  <li><strong>When you stop.</strong> <span class="ui">Process automatically</span> runs the steps straight away, <span class="ui">Ask me</span> lets you choose when you stop, and <span class="ui">Just keep the audio</span> does nothing else.</li>
+  <li><strong>The steps.</strong> Transcribe (and in which language), identify who's speaking, and write notes with a particular prompt and AI.</li>
+  <li><strong>Remember these settings</strong> saves your changes, so the tile opens like this next time. For Start from scratch, give it a name and it gets its own tile on the New Recording page.</li>
+</ul>
+<p>Click <span class="ui">Record</span> or press <kbd>⌘</kbd><kbd>R</kbd> to start. <kbd>Esc</kbd> goes back to the New Recording page.</p>
+
+<div class="tip"><p><strong>Someone else on your microphone?</strong> If a colleague is using your Mac, take yourself off your microphone in Set up and add their name, so the transcript doesn't call them you.</p></div>
+
+<h2 id="while-recording">While you're recording</h2>
+<!-- picture “recording-now” not taken yet -->
+<ul>
+  <li><strong>Live transcript.</strong> A rough transcript as you go, so you can see it's working. Once it has heard enough of someone, it shows who's speaking. The proper transcript is made when you stop.</li>
+  <li><strong>Mute a source</strong> with its switch, if something shouldn't be recorded for a moment.</li>
+  <li><strong>Pause</strong> (<kbd>⇧</kbd><kbd>⌘</kbd><kbd>R</kbd>) stops recording until you resume, in the same recording.</li>
+  <li><strong>Screenshot</strong> (<kbd>⇧</kbd><kbd>⌘</kbd><kbd>S</kbd>) keeps a picture of your screen or one window with the recording. See <a href="screenshots.html">Screenshots</a>.</li>
+  <li><strong>Stop</strong> (<kbd>⌘</kbd><kbd>R</kbd>) finishes the recording.</li>
+</ul>
+<p>The bottom of the window says what will happen when you stop.</p>
+
+<h3 id="mini-window">The mini window</h3>
+<!-- picture “mini-window” not taken yet -->
+<p>Click <span class="ui">Mini Window</span> or press <kbd>⇧</kbd><kbd>⌘</kbd><kbd>M</kbd> to shrink AudioRoute to a small window that floats over your call, showing the latest line, a screenshot button and Stop. To always switch to it when you start recording, turn on <span class="ui">Switch to the mini window</span> in <span class="ui">Settings › General</span>. While recording, a glow runs round its edge so you can see at a glance that it's on. If you close the main window while recording, the recording carries on in the mini window.</p>
+
+<h3 id="still-recording">Still recording?</h3>
+<p>Forgot to stop after a call? When nothing has been heard for 5 minutes, AudioRoute asks whether you're still recording, with a sound, and counts down a minute. Click <span class="ui">Keep Recording</span> to carry on (or just start talking). If nobody answers, it stops by itself and cuts off the quiet at the end. A fan or a noisy room counts as quiet.</p>
+<p>It also reminds you every hour that it's still recording. Change both in <span class="ui">Settings › General</span>.</p>
+
+<h2 id="when-you-stop">When you stop</h2>
+<h3>After Just record</h3>
+<!-- picture “saved” not taken yet -->
+<ul>
+  <li><strong>Name it</strong>, or leave it empty and it's named from its notes.</li>
+  <li><strong>What would you like from it?</strong> Tick the steps: transcribe, identify who's speaking, write notes.</li>
+  <li><strong>How many people on each?</strong> Filled in from the voices heard while recording. Take off anyone who wasn't there and add names if you know them. You can always name voices later.</li>
+</ul>
+<p>Then click <span class="ui">Process recording</span>, or <span class="ui">Just keep the audio</span> to leave it as it is (you can process it later from its page). Tick <span class="ui">Always do this after Just record</span> to skip this question next time.</p>
+
+<h3>Getting it ready</h3>
+<!-- picture “processing” not taken yet -->
+<p>AudioRoute works through the steps: saving the recording, removing the call's echo from your microphone, transcribing, telling voices apart, recognising people, checking who said what, finding sections, and writing notes. The recording is already saved, so <span class="ui">Cancel</span> just stops what's left and opens it. You can switch the notes off before they start, or <span class="ui">Skip</span> them while they're being written, and write them later.</p>
+<p>When it's done, the recording opens. If you start another recording meanwhile, the last one waits and is got ready afterwards.</p>
+
+<h2 id="trim">Silence at either end</h2>
+<p>If a recording has more than 10 seconds of silence at its start or end (say you forgot to stop after the call), its page offers to cut it off: <span class="ui">Trim Silence</span>, <span class="ui">Adjust…</span> to choose exactly what to keep, or <span class="ui">Not Now</span>. You can also trim any time from <span class="ui">More › Trim…</span>. See <a href="recordings.html#trim">Trimming</a>.</p>
+
+<h2 id="tips">Tips for good recordings</h2>
+<ul>
+  <li><strong>Headphones help.</strong> AudioRoute removes the call's echo from your microphone, but less echo means fewer mistakes about who said what.</li>
+  <li><strong>Record the app, not everything,</strong> when you'll be playing other sound during a call: add just your browser or meeting app as a source in Set up.</li>
+  <li><strong>Add names you expect</strong> in Set up, or in <span class="ui">Settings › Transcription</span> as words and names to listen for, so they're spelled right.</li>
+</ul>
+<footer class="pager"><a class="prev" href="./">← Getting started</a><a class="next" href="recordings.html">Transcripts and people →</a></footer>
+</main>
+</div>
+</body>
+</html>

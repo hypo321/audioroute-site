@@ -1,0 +1,86 @@
+<!doctype html>
+<html lang="en-GB">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Settings · AudioRoute Guide</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header class="top">
+  <a class="brand" href="../">AudioRoute</a>
+  <span class="crumb"><a href="./">Guide</a></span>
+  <button class="menu" aria-expanded="false" aria-controls="contents" onclick="var n=document.body.classList.toggle('open');this.setAttribute('aria-expanded',n)">Contents</button>
+</header>
+<div class="wrap">
+<nav id="contents" aria-label="Guide contents"><ol>
+<li><a href="./">Getting started</a></li>
+<li><a href="recording.html">Recording</a></li>
+<li><a href="recordings.html">Transcripts and people</a></li>
+<li><a href="notes.html">Notes</a></li>
+<li><a href="screenshots.html">Screenshots</a></li>
+<li><a href="sharing.html">Saving and sharing</a></li>
+<li><a href="library.html">Your library</a></li>
+<li><a href="people.html">People and voices</a></li>
+<li><a href="other-macs.html">More than one Mac</a></li>
+<li><a href="settings.html" aria-current="page">Settings</a></li>
+<li><a href="help.html">Updates and troubleshooting</a></li>
+<li><a href="whats-new.html">What&#x27;s new</a></li>
+</ol></nav>
+<main>
+<h1>Settings</h1>
+<p class="lead">Open Settings with AudioRoute › Settings… or ⌘,. There are six panes; hover over any setting in the app to see what it does.</p>
+<h2 id="general">General</h2>
+<!-- picture “settings-general” not taken yet -->
+<ul>
+  <li><strong>Save in</strong>: the folder your recordings are kept in. <span class="ui">Change…</span> picks another.</li>
+  <li><strong>Switch to the mini window</strong> as soon as you start recording.</li>
+  <li><strong>Remind me it's still recording</strong>: every hour by default, or every 30 minutes, every 2 hours, or never.</li>
+  <li><strong>Check I'm still recording</strong>: after 5 minutes of quiet by default (2 to 30), or never. See <a href="recording.html#still-recording">Still recording?</a></li>
+  <li><strong>Screenshots</strong>: whether AudioRoute has Screen Recording permission, with a button to allow it.</li>
+  <li><strong>Google Docs</strong>: connect or disconnect your Google account, and whether to save new notes to Google Docs automatically. See <a href="sharing.html#google-docs">Google Docs</a>.</li>
+</ul>
+
+<h2 id="recording">Recording</h2>
+<!-- picture “settings-recording” not taken yet -->
+<ul>
+  <li><strong>Show a live transcript</strong> while recording, and <strong>Show who's speaking</strong> in it. The live transcript is English only; the full transcript, made when you stop, isn't affected.</li>
+  <li><strong>Remove the call's echo from your microphone</strong>: uses your Mac's own echo cancellation, as FaceTime does, so the other side doesn't end up in your lines. While a call records, macOS plays other sound a little quieter. Works with your Mac's default microphone.</li>
+  <li><strong>After recording</strong>: what happens when you stop a recording that doesn't say otherwise: transcribe and identify speakers, then write notes with a chosen prompt and AI.</li>
+</ul>
+
+<h2 id="transcription">Transcription</h2>
+<!-- picture “settings-transcription” not taken yet -->
+<ul>
+  <li><strong>Recognise speech with</strong>: <strong>Parakeet</strong> (best with names, understands many languages, about 610 MB to download) or <strong>Apple</strong> (built in, English only).</li>
+  <li><strong>Words and names</strong> to listen for, separated by commas: people's names, places, products. Parakeet uses them; Apple's recogniser doesn't.</li>
+  <li><strong>Speech and voice models</strong>: which are downloaded, with a button to manage them.</li>
+  <li><strong>Tell voices apart</strong>: find each person on a call, or sharing a microphone. Several people on a call start as Remote 1, Remote 2 and so on until they're named.</li>
+  <li><strong>Your name</strong>, used for you on your microphone in every recording, and <strong>Other side</strong>, what the other side of a call starts as.</li>
+</ul>
+
+<h2 id="ai">AI</h2>
+<!-- picture “settings-ai” not taken yet -->
+<ul>
+  <li><strong>Write notes with</strong>: the AI used unless a prompt or a recording's setup chooses another. It also checks who said what and finds sections.</li>
+  <li><strong>Language</strong>: <span class="ui">Same as the conversation</span>, or always one language.</li>
+  <li><strong>Apple Intelligence</strong>: whether it's ready. If not, turn it on in System Settings.</li>
+  <li><strong>Ollama</strong>: the model to use, from those you've installed. <span class="ui">Refresh</span> looks again.</li>
+  <li><strong>Claude</strong>: connect with an API key or Claude Code, choose the model, and whether to send without asking each time. See <a href="notes.html#claude">Using Claude</a>.</li>
+</ul>
+
+<h2 id="other-macs">Other Macs</h2>
+<p>Sharing this Mac's library, or joining another Mac's. See <a href="other-macs.html">More than one Mac</a>.</p>
+
+<h2 id="advanced">Advanced</h2>
+<!-- picture “settings-advanced” not taken yet -->
+<ul>
+  <li><strong>Echo</strong>: fine-tuning for how the call's echo is kept out of your microphone. The usual settings suit speakers, earbuds and webcams; change them only if your lines include the other side, or your quiet words go missing.</li>
+  <li><strong>Activity log</strong>: everything AudioRoute has done, and how long it took. See <a href="help.html#activity-log">Troubleshooting</a>.</li>
+  <li><strong>Compressing recordings</strong>: recordings from older versions of AudioRoute can be stored in Apple Lossless here, in about half the space.</li>
+</ul>
+<footer class="pager"><a class="prev" href="other-macs.html">← More than one Mac</a><a class="next" href="help.html">Updates and troubleshooting →</a></footer>
+</main>
+</div>
+</body>
+</html>
