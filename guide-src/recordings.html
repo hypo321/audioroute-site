@@ -19,6 +19,7 @@
 
 <h2 id="transcript">The transcript</h2>
 <p><strong>Click any word</strong> to play from there. While it plays, the line being said is highlighted.</p>
+<p>Above the transcript, a line with the AI's logo says which AI checked who said what and divided it into sections, and when: "Checked by Claude Haiku 5.5, 3 Dec", for example. Point at it for the exact model and time.</p>
 <p>Choose the layout above the transcript:</p>
 <ul>
   <li><strong>Columns</strong>: a column for each side (you, and the call), lined up in time. Good for seeing who was talking over whom.</li>
@@ -29,7 +30,7 @@
 
 <h3 id="fix-who">Fixing who said a line</h3>
 <p>Right-click a line and choose <span class="ui">Said By</span>: anyone in the recording, <span class="ui">Someone You Know</span>, a <span class="ui">New Person…</span>, or <span class="ui">Anonymous</span>. Once you've moved a few lines, AudioRoute offers to find other lines that sound like the same person and lets you tick which to move.</p>
-<p>If everything on one side belongs to the other (the microphone was on the left, say), <span class="ui">Swap Speakers</span> swaps them. <span class="ui">Separate Voices Again</span> lets you say how many people each source really had and tells the voices apart again.</p>
+<p>If everything on one side belongs to the other (the microphone was on the left, say), <span class="ui">Swap Speakers</span> swaps them. If a source had more or fewer people than AudioRoute found, choose <span class="ui">More › Redo…</span> and change <span class="ui">How many people on each?</span>: it tells the voices apart again. See <a href="#redo">Redo</a>.</p>
 
 <h3 id="fix-words">Fixing words</h3>
 <p>Right-click a line and choose <span class="ui">Edit Words…</span>. Words AudioRoute corrected for you (a name it misheard, for example) are marked: hover to see what it heard, and <span class="ui">Restore</span> to put it back. To get names right first time, add them in <span class="ui">Settings › Transcription</span> as words and names to listen for.</p>
@@ -53,12 +54,22 @@
   <tr><td>Rename…</td><td>Change its title. New recordings are named from their notes.</td></tr>
   <tr><td>Show in Finder</td><td>The recording's folder, with its audio and everything AudioRoute made from it.</td></tr>
   <tr><td>Trim…</td><td>Cut off the start or end. See <a href="#trim">Trimming</a>.</td></tr>
-  <tr><td>Transcribe Again</td><td>Transcribe it again, for example after adding names to listen for.</td></tr>
-  <tr><td>Check Again</td><td>Check who said what again, and ask about anything that can't be settled.</td></tr>
-  <tr><td>Find Sections</td><td>Divide it into sections again.</td></tr>
-  <tr><td>Start Over…</td><td>Remove the transcript, names, corrections and notes, and process it again from the audio as if it were new. This can't be undone.</td></tr>
+  <tr><td>Show Screenshots in Finder</td><td>The screenshots taken while recording, if there are any.</td></tr>
+  <tr><td>Redo…</td><td>Do some of its steps again, or start over from the audio. See <a href="#redo">Redo</a>.</td></tr>
   <tr><td>Move to Trash</td><td>Delete the recording. It goes to the Trash, so you can get it back from there.</td></tr>
 </table>
+
+<h2 id="redo">Redo</h2>
+<shot name="redo" alt="The Redo sheet: the same steps as Set up, with what's out of date ticked and a line under each saying why, and Start Over at the bottom" size="medium">Redo on a recording that's up to date, so nothing is ticked. Anything out of date would be ticked already, with a line saying why.</shot>
+<p>Choose <span class="ui">More › Redo…</span> to do some of a recording's steps again. It has the same steps as <a href="recording.html#set-up">Set up</a>: transcribe (and in which language), identify who's speaking (and how many people were on each source), find sections, and write notes, with the AI to use.</p>
+<ul>
+  <li><strong>What's out of date is already ticked</strong>, with a line under it saying why: sections that were never found, notes written before it was last transcribed, or notes quoting lines whose speaker has since changed. If nothing is out of date, nothing is ticked and it says so.</li>
+  <li><strong>Anything you leave unticked stays as it is</strong>, including names and corrections you've made.</li>
+  <li><strong>Transcribing again</strong> also works out who's speaking, finds the sections and rewrites the notes, if it has any. Do it after adding names to listen for, or with Parakeet for a conversation that isn't in English.</li>
+  <li><strong>Notes</strong> start with the prompt and AI used last time, so they match what was there.</li>
+</ul>
+<p>Click <span class="ui">Redo</span> to start. It runs like any other recording being got ready, one at a time.</p>
+<p><strong>Start Over…</strong>, at the bottom of the sheet, removes the transcript, who said what, names, questions, corrections and notes, and processes it again from the audio as if it were new. Voices of people you know are still recognised. Nothing is removed until you click <span class="ui">Start Over</span>, and <span class="ui">Back</span> returns to Redo. Starting over can't be undone.</p>
 
 <h2 id="trim">Trimming</h2>
 <p>Choose <span class="ui">More › Trim…</span>. The dead air at both ends is already marked to go. Drag the yellow handles to choose what to keep; the shaded parts are cut off. Click or drag on the waveform to listen from anywhere, and press <kbd>Space</kbd> to play what you're keeping. <span class="ui">Start Here</span> and <span class="ui">End Here</span> move a handle to where you're listening.</p>
