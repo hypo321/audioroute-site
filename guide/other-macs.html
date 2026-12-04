@@ -1,0 +1,78 @@
+<!doctype html>
+<html lang="en-GB">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>More than one Mac · AudioRoute Guide</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header class="top">
+  <a class="brand" href="../">AudioRoute</a>
+  <span class="crumb"><a href="./">Guide</a></span>
+  <button class="menu" aria-expanded="false" aria-controls="contents" onclick="var n=document.body.classList.toggle('open');this.setAttribute('aria-expanded',n)">Contents</button>
+</header>
+<div class="wrap">
+<nav id="contents" aria-label="Guide contents"><ol>
+<li><a href="./">Getting started</a></li>
+<li><a href="recording.html">Recording</a></li>
+<li><a href="recordings.html">Transcripts and people</a></li>
+<li><a href="notes.html">Notes</a></li>
+<li><a href="screenshots.html">Screenshots</a></li>
+<li><a href="sharing.html">Saving and sharing</a></li>
+<li><a href="library.html">Your library</a></li>
+<li><a href="people.html">People and voices</a></li>
+<li><a href="other-macs.html" aria-current="page">More than one Mac</a></li>
+<li><a href="settings.html">Settings</a></li>
+<li><a href="help.html">Updates and troubleshooting</a></li>
+<li><a href="whats-new.html">What&#x27;s new</a></li>
+</ol></nav>
+<main>
+<h1>More than one Mac</h1>
+<p class="lead">If you have a Mac that stays on at home, such as a Mac mini, your Macs can share one library: record on any of them and find everything on all of them.</p>
+<div class="note"><p>This is optional. AudioRoute works fully on a single Mac, and nothing here changes until you turn it on.</p></div>
+
+<figure class="shot medium"><a href="img/light/settings-otherMacs.png" class="zoom"><picture><source srcset="img/dark/settings-otherMacs.png" media="(prefers-color-scheme: dark)"><img src="img/light/settings-otherMacs.png" alt="Settings, Other Macs: sharing this Mac&#x27;s library, and joining another Mac&#x27;s library" loading="lazy"></picture></a><figcaption>Settings › Other Macs.</figcaption></figure>
+
+<h2 id="how">How it works</h2>
+<ul>
+  <li>One Mac, the one that stays on, <strong>shares its library</strong>. Your other Macs <strong>join</strong> it.</li>
+  <li>Recordings from each Mac appear in the others' lists with their transcript and notes, and open like any other recording. Their audio plays from a smaller listening copy.</li>
+  <li>Renaming a recording, naming people, and deleting a recording on one Mac shows on the others. A recording deleted on another Mac is never deleted from the Mac that made it.</li>
+  <li>A joined Mac can send the recordings made on it to the shared Mac, so that one has them all. It keeps its own copy.</li>
+  <li>The people in sent recordings join the shared Mac's People: someone it already knows stays one person, with the new voice added.</li>
+  <li>Recordings in a group with "test" in its name aren't sent.</li>
+</ul>
+<p>Nothing is uploaded anywhere: your Macs talk to each other directly, on your home network or over Tailscale. Only Macs you allow can join.</p>
+
+<h2 id="share">On the Mac that stays on</h2>
+<ol class="steps">
+  <li>Open <span class="ui">Settings › Other Macs</span>.</li>
+  <li>Turn on <span class="ui">Let my other Macs join this Mac's library</span>.</li>
+  <li>Leave AudioRoute open on it, so the other Macs can reach it.</li>
+</ol>
+<p>While sharing, it makes small listening copies of the audio in the background, for the other Macs to play.</p>
+
+<h2 id="join">On each of your other Macs</h2>
+<ol class="steps">
+  <li>Open <span class="ui">Settings › Other Macs</span>. Under <span class="ui">Join another Mac's library</span>, AudioRoute lists the Macs at home that have it open.</li>
+  <li>Click <span class="ui">Join</span> beside the Mac that shares.</li>
+  <li>Both Macs show the same 4-digit number. On the sharing Mac, check the number and click <span class="ui">Allow</span>.</li>
+</ol>
+<p>If your Mac doesn't appear, macOS may need to let AudioRoute use the local network: allow it in <span class="ui">System Settings › Privacy &amp; Security › Local Network</span>. You can also join by the Mac's address (such as <code>mac-mini.local</code>).</p>
+<p><strong>Away from home?</strong> On the sharing Mac, click <span class="ui">Show a Pairing Code</span>, and type its address and the 6-digit code on the other Mac.</p>
+
+<h2 id="sending">Sending recordings</h2>
+<p>Once joined, turn on <span class="ui">Send recordings made on this Mac to</span> the shared Mac. Each recording is sent once nothing in it has changed for a couple of minutes, and again whenever it changes.</p>
+<p><span class="ui">Only send and fetch audio at home</span> (on by default) means recordings are only sent, and listening copies only fetched, while both Macs are on the same home network. Away from home, nothing goes over a phone's hotspot, and recordings made away wait until you're back.</p>
+
+<h2 id="leave">Leaving</h2>
+<p>Click <span class="ui">Leave This Library</span> on a joined Mac, or <span class="ui">Remove</span> beside a Mac in the sharing Mac's list. The other Mac's recordings disappear from this one; your own recordings stay where they are.</p>
+
+<h2 id="updates">Updates from the shared Mac</h2>
+<p>The shared Mac keeps the newest version of AudioRoute for the Macs joined to it, so they can update from it with <span class="ui">Check for Updates</span>. See <a href="help.html#updates">Updates</a>.</p>
+<footer class="pager"><a class="prev" href="people.html">← People and voices</a><a class="next" href="settings.html">Settings →</a></footer>
+</main>
+</div>
+</body>
+</html>

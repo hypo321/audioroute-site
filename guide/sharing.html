@@ -1,0 +1,85 @@
+<!doctype html>
+<html lang="en-GB">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Saving and sharing · AudioRoute Guide</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header class="top">
+  <a class="brand" href="../">AudioRoute</a>
+  <span class="crumb"><a href="./">Guide</a></span>
+  <button class="menu" aria-expanded="false" aria-controls="contents" onclick="var n=document.body.classList.toggle('open');this.setAttribute('aria-expanded',n)">Contents</button>
+</header>
+<div class="wrap">
+<nav id="contents" aria-label="Guide contents"><ol>
+<li><a href="./">Getting started</a></li>
+<li><a href="recording.html">Recording</a></li>
+<li><a href="recordings.html">Transcripts and people</a></li>
+<li><a href="notes.html">Notes</a></li>
+<li><a href="screenshots.html">Screenshots</a></li>
+<li><a href="sharing.html" aria-current="page">Saving and sharing</a></li>
+<li><a href="library.html">Your library</a></li>
+<li><a href="people.html">People and voices</a></li>
+<li><a href="other-macs.html">More than one Mac</a></li>
+<li><a href="settings.html">Settings</a></li>
+<li><a href="help.html">Updates and troubleshooting</a></li>
+<li><a href="whats-new.html">What&#x27;s new</a></li>
+</ol></nav>
+<main>
+<h1>Saving and sharing</h1>
+<p class="lead">Everything you can send on from a recording is in its Share menu: a Google Doc, the transcript in several formats, the notes, and the audio.</p>
+<h2 id="share-menu">The Share menu</h2>
+<p>Click <span class="ui">Share</span> in a recording's toolbar.</p>
+<table>
+  <tr><th>Section</th><th>What you can do</th></tr>
+  <tr><td>Transcript</td><td>Export as plain text, Markdown, subtitles (SRT), or chapters (as text, or as a podcast chapters file); or copy it.</td></tr>
+  <tr><td>Google Docs</td><td>Save the notes, screenshots and transcript as a Google Doc, or open or update the one you saved.</td></tr>
+  <tr><td>Notes</td><td>Export or copy the notes you're looking at.</td></tr>
+  <tr><td>Audio</td><td>Export the audio with its sections as chapters (an .m4a for podcast apps), or show the audio file in Finder.</td></tr>
+</table>
+
+<h2 id="google-docs">Google Docs</h2>
+<p>AudioRoute can save a recording as a Google Doc in your own Drive, laid out in three tabs:</p>
+<ul>
+  <li><strong>Quick notes</strong>: the summary and next steps.</li>
+  <li><strong>Full notes</strong>: the detailed notes, with your screenshots under the points they belong to.</li>
+  <li><strong>Transcript</strong>: each sentence on its own line, with its time and who said it, and a heading for each section.</li>
+</ul>
+<p>Times in the notes link to that moment in the Transcript tab, and people's names are shown as shaded labels. Nothing new is written for the doc: it uses the notes the recording already has, so write the notes you want first.</p>
+
+<h3 id="connect">Connecting your Google account</h3>
+<ol class="steps">
+  <li>Open <span class="ui">Settings › General</span> and, under <span class="ui">Google Docs</span>, click <span class="ui">Connect…</span>.</li>
+  <li>Sign in on Google's own page in your browser, and allow AudioRoute to make docs in your Drive.</li>
+  <li>Back in AudioRoute, your Google account is shown.</li>
+</ol>
+<p>AudioRoute can only see the docs it makes, kept in an <strong>AudioRoute</strong> folder in your Drive. It can't read anything else there. <span class="ui">Disconnect</span> ends its access; docs you've saved stay in your Drive.</p>
+
+<h3 id="save">Saving a recording</h3>
+<p>Choose <span class="ui">Share › Save to Google Docs</span>. When it's done, the doc opens in your browser. Afterwards, the Share menu offers:</p>
+<ul>
+  <li><span class="ui">Open in Google Docs</span>.</li>
+  <li><span class="ui">Update Google Doc</span>: replace what's in it with the notes, screenshots and transcript as they are now, keeping the same link.</li>
+  <li><span class="ui">Save as New Google Doc</span>: leave the old one as it is and make another.</li>
+</ul>
+<p>To save every recording automatically once its first notes are written, turn on <span class="ui">Save to Google Docs when notes are ready</span> in <span class="ui">Settings › General</span>. Each recording is saved once that way; update it from the Share menu.</p>
+
+<h2 id="exports">Transcript formats</h2>
+<table>
+  <tr><td>Plain Text</td><td>Readable anywhere, with times and names.</td></tr>
+  <tr><td>Markdown</td><td>For notes apps and documents.</td></tr>
+  <tr><td>Subtitles (SRT)</td><td>To add captions to a video of the same recording.</td></tr>
+  <tr><td>Chapters (Text)</td><td>Each section's start and name, a line each, as YouTube and most podcast hosts take them.</td></tr>
+  <tr><td>Podcast Chapters (JSON)</td><td>The chapters file podcast apps read.</td></tr>
+</table>
+<p>Chapter formats appear once the recording has sections.</p>
+
+<h2 id="files">The files themselves</h2>
+<p>Every recording is a folder in your recordings folder (<code>Music/AudioRoute</code> unless you've changed it in <span class="ui">Settings › General</span>). <span class="ui">More › Show in Finder</span> opens it. The audio is in Apple Lossless (<code>.m4a</code>), which any Mac app can play.</p>
+<footer class="pager"><a class="prev" href="screenshots.html">← Screenshots</a><a class="next" href="library.html">Your library →</a></footer>
+</main>
+</div>
+</body>
+</html>

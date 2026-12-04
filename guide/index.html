@@ -1,0 +1,112 @@
+<!doctype html>
+<html lang="en-GB">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Getting started · AudioRoute Guide</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header class="top">
+  <a class="brand" href="../">AudioRoute</a>
+  <span class="crumb"><a href="./">Guide</a></span>
+  <button class="menu" aria-expanded="false" aria-controls="contents" onclick="var n=document.body.classList.toggle('open');this.setAttribute('aria-expanded',n)">Contents</button>
+</header>
+<div class="wrap">
+<nav id="contents" aria-label="Guide contents"><ol>
+<li><a href="./" aria-current="page">Getting started</a></li>
+<li><a href="recording.html">Recording</a></li>
+<li><a href="recordings.html">Transcripts and people</a></li>
+<li><a href="notes.html">Notes</a></li>
+<li><a href="screenshots.html">Screenshots</a></li>
+<li><a href="sharing.html">Saving and sharing</a></li>
+<li><a href="library.html">Your library</a></li>
+<li><a href="people.html">People and voices</a></li>
+<li><a href="other-macs.html">More than one Mac</a></li>
+<li><a href="settings.html">Settings</a></li>
+<li><a href="help.html">Updates and troubleshooting</a></li>
+<li><a href="whats-new.html">What&#x27;s new</a></li>
+</ol></nav>
+<main>
+<h1>AudioRoute Guide</h1>
+<p class="lead">AudioRoute records your calls and conversations on your Mac, writes down who said what, and turns it into notes. This guide shows you how.</p>
+<figure class="shot "><a href="img/light/recording.png" class="zoom"><picture><source srcset="img/dark/recording.png" media="(prefers-color-scheme: dark)"><img src="img/light/recording.png" alt="A recording in AudioRoute: the people who spoke, a player with a waveform, and the transcript in two columns" loading="lazy"></picture></a><figcaption>A recording once AudioRoute has finished with it: who spoke, the player, and the transcript.</figcaption></figure>
+
+<h2 id="what-it-does">What AudioRoute does</h2>
+<ul>
+  <li><strong>Records</strong> your microphone and the sound your Mac plays (a video call, a podcast, any app), each on its own track.</li>
+  <li><strong>Transcribes</strong> it on your Mac. Your audio never leaves your computer to be turned into text.</li>
+  <li><strong>Works out who said what</strong>, telling voices apart and recognising people it has heard before.</li>
+  <li><strong>Writes notes</strong>: minutes with actions, a summary, or your own kind of notes, with the AI you choose.</li>
+  <li><strong>Keeps screenshots</strong> you take during a call next to what was being said at the time.</li>
+  <li><strong>Saves to Google Docs</strong>, or exports text, subtitles and chapters, when you want to share.</li>
+</ul>
+
+<h2 id="contents">In this guide</h2>
+<ul class="cards">
+  <li><a href="recording.html"><b>Recording</b><span>Just record, or set up a meeting, call or voice note.</span></a></li>
+  <li><a href="recordings.html"><b>Transcripts and people</b><span>Play, read and correct a recording.</span></a></li>
+  <li><a href="notes.html"><b>Notes</b><span>Minutes, summaries and your own prompts.</span></a></li>
+  <li><a href="screenshots.html"><b>Screenshots</b><span>Capture slides and screens while you record.</span></a></li>
+  <li><a href="sharing.html"><b>Saving and sharing</b><span>Google Docs, exports and chapters.</span></a></li>
+  <li><a href="library.html"><b>Your library</b><span>Groups, search and finding things again.</span></a></li>
+  <li><a href="people.html"><b>People and voices</b><span>Names, To Check and the voice map.</span></a></li>
+  <li><a href="other-macs.html"><b>More than one Mac</b><span>One library across your Macs.</span></a></li>
+  <li><a href="settings.html"><b>Settings</b><span>Every pane, and what to change.</span></a></li>
+  <li><a href="help.html"><b>Updates and troubleshooting</b><span>Staying up to date, and when things go wrong.</span></a></li>
+</ul>
+
+<h2 id="install">Installing AudioRoute</h2>
+<p>AudioRoute isn't in the App Store. You'll be given a disk image, <code>AudioRoute-&lt;version&gt;.dmg</code>.</p>
+<ol class="steps">
+  <li>Open the disk image and drag <strong>AudioRoute</strong> onto the <strong>Applications</strong> shortcut beside it. Then eject the disk image.</li>
+  <li>Open AudioRoute from your Applications folder. The first time, macOS may say it can't check the app. If it does, open <span class="ui">System Settings › Privacy &amp; Security</span>, scroll down and click <span class="ui">Open Anyway</span>.</li>
+  <li>From then on, AudioRoute keeps itself up to date: see <a href="help.html#updates">Updates</a>.</li>
+</ol>
+<p>AudioRoute needs macOS 26 or later.</p>
+
+<h2 id="first-open">The first time you open it</h2>
+<h3>Speech and voice models</h3>
+<p>AudioRoute transcribes and tells voices apart on your Mac, using a few models that it downloads once and then uses offline. The first time, it lists them with their sizes (the main speech model is about 600 MB). Untick anything you don't want now: it's offered again the first time a recording needs it, or from <span class="ui">AudioRoute › Download Models…</span>.</p>
+
+<h3>Permissions</h3>
+<p>macOS asks for each of these the first time AudioRoute needs it:</p>
+<table>
+  <tr><th>Permission</th><th>What it's for</th></tr>
+  <tr><td>Microphone</td><td>Recording you, and any other microphone you choose.</td></tr>
+  <tr><td>System audio recording</td><td>Recording what your Mac plays: the other side of a call, a video, an app.</td></tr>
+  <tr><td>Speech recognition</td><td>Apple's speech recogniser, if you use it. It runs on your Mac.</td></tr>
+  <tr><td>Screen Recording</td><td>Only for <a href="screenshots.html">screenshots</a> while you record.</td></tr>
+  <tr><td>Local Network</td><td>Only if you <a href="other-macs.html">join your Macs together</a>.</td></tr>
+</table>
+<p>AudioRoute only listens to your microphone while you're setting up a recording or recording. It doesn't listen while it's just open.</p>
+
+<h3>Your name</h3>
+<p>AudioRoute names you on your own microphone in every recording, starting with your Mac account's first name. To change it, open <span class="ui">Settings › Transcription</span>.</p>
+
+<h2 id="first-recording">Your first recording</h2>
+<ol class="steps">
+  <li>Press <kbd>⌘</kbd><kbd>R</kbd>, or click the big red <span class="ui">Just record</span> button. AudioRoute records your microphone and everything your Mac plays.</li>
+  <li>Have your call. The live transcript shows it's hearing you.</li>
+  <li>Press <kbd>⌘</kbd><kbd>R</kbd> again to stop. Choose what you'd like from it (a transcript, notes), and AudioRoute gets it ready.</li>
+  <li>The recording opens: read the transcript, play any line, and look at the notes.</li>
+</ol>
+<p>Read <a href="recording.html">Recording</a> for everything else you can do, such as setting up a meeting so its notes are written as soon as it ends.</p>
+
+<h2 id="window">Finding your way around</h2>
+<figure class="shot "><a href="img/light/start.png" class="zoom"><picture><source srcset="img/dark/start.png" media="(prefers-color-scheme: dark)"><img src="img/light/start.png" alt="AudioRoute&#x27;s window: the sidebar on the left with Record, Search and the list of recordings; the New Recording page on the right" loading="lazy"></picture></a><figcaption>The sidebar lists your recordings. On the right is whatever you've chosen: here, a new recording.</figcaption></figure>
+<ul>
+  <li><strong>Record</strong> at the top of the sidebar always brings you back to start a new recording.</li>
+  <li><strong>Search</strong> (<kbd>⌘</kbd><kbd>F</kbd>) looks through titles, people, transcripts and notes.</li>
+  <li><strong>Recordings</strong> and <strong>People</strong> switch the sidebar between your recordings and everyone AudioRoute knows.</li>
+  <li><strong>To Check</strong> appears when there's something for you to confirm, such as a name AudioRoute guessed.</li>
+  <li>The back and forward arrows in the toolbar move between the pages you've visited.</li>
+</ul>
+
+<h2 id="privacy">Your privacy</h2>
+<p>Recordings, transcripts and voices stay on your Mac. Transcription always happens on your Mac. Notes are written by the AI you choose: Apple's on-device model and Ollama run on your Mac, while Claude is online and AudioRoute asks before it sends a transcript there. Saving to Google Docs only happens when you ask. See the <a href="../privacy.html">privacy policy</a>.</p>
+<footer class="pager"><a class="next" href="recording.html">Recording →</a></footer>
+</main>
+</div>
+</body>
+</html>
