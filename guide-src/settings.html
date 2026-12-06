@@ -2,13 +2,13 @@
 <!-- intro: Open Settings with AudioRoute › Settings… or ⌘,. There are six panes; hover over any setting in the app to see what it does. -->
 
 <h2 id="general">General</h2>
-<shot name="settings-general" alt="Settings, General: where recordings are saved, reminders while recording, screenshots permission and Google Docs" size="medium"></shot>
+<shot name="settings-general" alt="Settings, General: where recordings are saved, reminders while recording, the screenshot shortcut and Google Docs" size="medium"></shot>
 <ul>
   <li><strong>Save in</strong>: the folder your recordings are kept in. <span class="ui">Change…</span> picks another.</li>
   <li><strong>Switch to the mini window</strong> as soon as you start recording.</li>
   <li><strong>Remind me it's still recording</strong>: every hour by default, or every 30 minutes, every 2 hours, or never.</li>
   <li><strong>Check I'm still recording</strong>: after 5 minutes of quiet by default (2 to 30), or never. See <a href="recording.html#still-recording">Still recording?</a></li>
-  <li><strong>Screenshots</strong>: whether AudioRoute has Screen Recording permission, with a button to allow it.</li>
+  <li><strong>Screenshot shortcut</strong>: the keys that take a screenshot while recording, in any app (<kbd>⇧</kbd><kbd>⌘</kbd><kbd>S</kbd> unless you change them). Click, then press new keys with <kbd>⌘</kbd> or <kbd>⌃</kbd>; <span class="ui">Reset</span> goes back. See <a href="screenshots.html#shortcut">Changing the keys</a>.</li>
   <li><strong>Google Docs</strong>: connect or disconnect your Google account, and whether to save new notes to Google Docs automatically. See <a href="sharing.html#google-docs">Google Docs</a>.</li>
 </ul>
 
@@ -17,7 +17,7 @@
 <ul>
   <li><strong>Show a live transcript</strong> while recording, and <strong>Show who's speaking</strong> in it. The live transcript is English only; the full transcript, made when you stop, isn't affected.</li>
   <li><strong>Remove the call's echo from your microphone</strong>: uses your Mac's own echo cancellation, as FaceTime does, so the other side doesn't end up in your lines. While a call records, macOS plays other sound a little quieter. Works with your Mac's default microphone.</li>
-  <li><strong>What Just record does when you stop</strong>: <span class="ui">Ask me</span> (the usual), <span class="ui">Process automatically</span> or <span class="ui">Just keep the audio</span>, then the steps to run: transcribe (and in which language), identify who's speaking, write notes with a prompt, and the AI to use. The same steps are used for anything without steps of its own, such as a file you import or a recording that was never processed. A kind of recording, such as 1:1 meeting, has its own steps in <a href="recording.html#set-up">Set up</a>.</li>
+  <li><strong>What Just record does when you stop</strong>: <span class="ui">Ask me</span> (the usual), <span class="ui">Process automatically</span> or <span class="ui">Just keep the audio</span>, then the steps to run: transcribe (and in which language), identify who's speaking, find sections, write notes, and the AI to use. The same steps are used for anything without steps of its own, such as a file you import, a recording processed later from its page, or one carried on after you quit. A style, such as 1:1 meeting, has its own steps in <a href="recording.html#set-up">Set up</a>.</li>
 </ul>
 
 <h2 id="transcription">Transcription</h2>
@@ -31,22 +31,23 @@
 </ul>
 
 <h2 id="ai">AI</h2>
-<shot name="settings-ai" alt="Settings, AI: the AI that writes notes, the language, and Apple Intelligence, Ollama and Claude" size="medium"></shot>
+<shot name="settings-ai" alt="Settings, AI: the one AI for checking and notes, the language, and Apple Intelligence, Ollama and Claude" size="medium"></shot>
 <ul>
-  <li><strong>Write notes with</strong>: the AI used unless a prompt or a recording's setup chooses another. It also checks who said what and finds sections.</li>
+  <li><strong>AI</strong>, under <span class="ui">Checking and notes</span>: the one AI that checks who said what, finds sections and writes the notes. A style or Redo can choose another for its recordings, and <span class="ui">Rewrite with…</span> on the Notes tab writes one recording's notes with another.</li>
   <li><strong>Language</strong>: <span class="ui">Same as the conversation</span>, or always one language.</li>
   <li><strong>Apple Intelligence</strong>: whether it's ready. If not, turn it on in System Settings.</li>
   <li><strong>Ollama</strong>: the model to use, from those you've installed. <span class="ui">Refresh</span> looks again.</li>
-  <li><strong>Claude</strong>: connect with an API key or Claude Code, choose the model, and whether to send without asking each time. See <a href="notes.html#claude">Using Claude</a>.</li>
+  <li><strong>Claude</strong>: connect with an API key or Claude Code, choose the model, and <span class="ui">Allowed to send transcripts to Claude</span> (asked once, when you first choose Claude). See <a href="notes.html#claude">Using Claude</a>.</li>
 </ul>
 
 <h2 id="other-macs">Other Macs</h2>
 <p>Sharing this Mac's library, or joining another Mac's. See <a href="other-macs.html">More than one Mac</a>.</p>
 
 <h2 id="advanced">Advanced</h2>
-<shot name="settings-advanced" alt="Settings, Advanced: echo fine-tuning and the activity log" size="medium"></shot>
+<shot name="settings-advanced" alt="Settings, Advanced: echo fine-tuning, the activity log and the Developer menu" size="medium"></shot>
 <ul>
   <li><strong>Echo</strong>: fine-tuning for how the call's echo is kept out of your microphone. The usual settings suit speakers, earbuds and webcams; change them only if your lines include the other side, or your quiet words go missing.</li>
   <li><strong>Activity log</strong>: everything AudioRoute has done, and how long it took. See <a href="help.html#activity-log">Troubleshooting</a>.</li>
+  <li><strong>Show Developer menu</strong>: adds a Developer menu with <span class="ui">Import Test Recordings…</span>, for trying AudioRoute on YouTube videos, podcast episodes and web links, cut to a length. Test recordings stay on this Mac. It's already on if you've used test recordings before. Your own audio comes in with <a href="library.html#import">File › Import Audio…</a>.</li>
   <li><strong>Compressing recordings</strong>: recordings from older versions of AudioRoute can be stored in Apple Lossless here, in about half the space.</li>
 </ul>

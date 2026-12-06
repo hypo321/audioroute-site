@@ -29,39 +29,54 @@
 </ol></nav>
 <main>
 <h1>Notes</h1>
-<p class="lead">AudioRoute writes notes from the transcript: meeting minutes with actions, a detailed or quick summary, or notes in your own words.</p>
-<figure class="shot "><a href="img/light/notes.png" class="zoom"><picture><source srcset="img/dark/notes.png" media="(prefers-color-scheme: dark)"><img src="img/light/notes.png" alt="The Notes tab: meeting minutes with a summary, decisions and actions, with times you can click" loading="lazy"></picture></a><figcaption>Meeting minutes for the garden call. Click a time to hear that moment.</figcaption></figure>
+<p class="lead">AudioRoute writes one set of notes for each recording, in three parts: a short summary, the next steps, and full notes.</p>
+<figure class="shot "><a href="img/light/notes.png" class="zoom"><picture><source srcset="img/dark/notes.png" media="(prefers-color-scheme: dark)"><img src="img/light/notes.png" alt="The Notes tab: the Summary, Next steps and Full notes on one page, with a bar to jump between them and times you can click" loading="lazy"></picture></a><figcaption>The notes for the garden call. Click a time to hear that moment.</figcaption></figure>
+
+<h2 id="three-parts">Three parts, on one page</h2>
+<p>A recording's notes come in three parts, written together:</p>
+<ul>
+  <li><strong>Summary</strong>: a few sentences on what it was about.</li>
+  <li><strong>Next steps</strong>: who's doing what. For something you listened to, this is <strong>To follow up</strong>: what's worth looking into afterwards.</li>
+  <li><strong>Full notes</strong>: everything in detail, with the time each point was made.</li>
+</ul>
+<p>They're on one page in the <span class="ui">Notes</span> tab, with a bar at the top to jump to each part. What they cover depends on what the recording is (see below), so there's nothing to choose before they're written.</p>
+
+<h2 id="kind">Took part or listened to</h2>
+<p>The notes are written to suit what the recording is:</p>
+<table>
+  <tr><th>The recording is</th><th>Its notes cover</th></tr>
+  <tr><td>A conversation you took part in</td><td>Who was there, decisions and actions</td></tr>
+  <tr><td>Something you listened to, such as a podcast or a talk</td><td>Who spoke, the main points, quotes and what was mentioned</td></tr>
+</table>
+<p>A <a href="recording.html#styles">style</a> says which it is: meetings and voice notes are something you take part in, Mac audio only is something you listen to. For Just record and files you import, AudioRoute works it out. It shows first in the <a href="recordings.html#people-bar">people bar</a>, such as <span class="ui">1:1 meeting · took part</span>; click it to change it. If AudioRoute isn't sure, it shows in orange with a question mark (<span class="ui">Took part?</span>), so you can say which.</p>
+<p>If you change it after the notes were written, the notes say <span class="ui">Written as listened to</span> (or <span class="ui">took part</span>), and <a href="recordings.html#redo">Redo</a> ticks them to be written again.</p>
 
 <h2 id="automatic">Notes written for you</h2>
-<p>If a recording's steps include notes (the meeting kinds do), they're written as soon as it's transcribed, and the recording is named from them. Each kind of recording has its own steps in <a href="recording.html#set-up">Set up</a>. Just record, and anything without a kind (such as a file you import), uses the steps in <span class="ui">Settings › Recording › What Just record does when you stop</span>.</p>
+<p>If a recording's steps include <span class="ui">Write notes</span>, they're written as soon as it's transcribed, and the recording is named from them. Each style has its own steps in <a href="recording.html#set-up">Set up</a>. Just record, and files you import, use the steps in <span class="ui">Settings › Recording</span>.</p>
+<p>If a recording has no notes yet, the Notes tab has <span class="ui">Write Notes with</span> and the AI from Settings, or <span class="ui">Write with another AI…</span>. The notes appear as they're written; <span class="ui">Stop</span> stops them.</p>
 
-<h2 id="write">Writing notes yourself</h2>
-<ol class="steps">
-  <li>Open the recording and choose the <span class="ui">Notes</span> tab.</li>
-  <li>Under <span class="ui">Write</span>, choose what to write: <strong>Meeting minutes with actions</strong>, a <strong>Detailed summary of conversation</strong>, a <strong>Quick summary of conversation</strong>, or one of your own prompts.</li>
-  <li>Under <span class="ui">Using</span>, choose the AI (see below).</li>
-  <li>Click <span class="ui">Generate</span>. The notes appear as they're written; <span class="ui">Stop</span> stops them.</li>
-</ol>
-<p>Each set of notes is kept with the recording. If you've written more than one, choose which to see from the menu above them, with <span class="ui">Copy</span>, <span class="ui">Export…</span> and <span class="ui">Delete</span> beside it.</p>
-<p><strong>This recording is</strong> tells the AI whether it's a conversation you took part in (notes get attendees, decisions and actions) or something you listened to, such as a podcast or a talk (notes get who spoke, the main points, quotes and what was mentioned). AudioRoute guesses, and you can change it.</p>
-
-<h3 id="reading">Reading notes</h3>
+<h2 id="reading">Reading notes</h2>
 <ul>
-  <li><strong>Who wrote them.</strong> Beside the notes menu, a line with the AI's logo says which AI wrote them and when: "Written by Claude Haiku 5.5, 3 Dec", or "Apple's on-device model". Point at it for the exact model and time.</li>
-  <li><strong>Times</strong> such as [12:04] show where each point was made. Click one to play from there.</li>
+  <li><strong>Who wrote them.</strong> One line above the notes, with the AI's logo, says which AI wrote them and when: "Written by Claude Haiku 5.5, 3 Dec", or "Apple's on-device model". Point at it for the exact model and time. If the conversation or the notes aren't in English, the line says which language.</li>
+  <li><strong>Times</strong> are small tinted chips, such as <span class="ui">12:04</span> or <span class="ui">42:01–46:20</span>. Click one to play from there.</li>
   <li><strong>Names</strong> are highlighted in each person's colour, as in the transcript.</li>
   <li><strong>A camera</strong> beside a point means a screenshot was taken while it was being said. Point at it for a preview; click to open it in the Images tab.</li>
   <li>Notes never guess anyone's gender. They use the pronouns you've set for someone (on their <a href="people.html#person">page</a>), and otherwise their name or "they".</li>
 </ul>
+<p>Beside that line are <span class="ui">Copy</span>, <span class="ui">Export…</span> and <span class="ui">Delete</span>.</p>
+
+<h2 id="rewrite">Writing them again</h2>
+<p>Click <span class="ui">Rewrite with…</span> to write all three parts again, with the same AI or another. Do it after correcting names in the transcript, or to compare what a different AI makes of it.</p>
+<p>The notes it replaces aren't lost. They're kept under <span class="ui">Earlier notes</span> at the foot of the page, with notes written before notes came in three parts. Open one to read, copy or delete it, and <span class="ui">Back to the Notes</span> returns to the current ones.</p>
 
 <h2 id="ai">Which AI writes them</h2>
 <table>
   <tr><th>AI</th><th>Where it runs</th><th>Good for</th></tr>
-  <tr><td>Apple</td><td>On your Mac (needs Apple Intelligence turned on)</td><td>Free and private. Its memory is small, so long conversations are read in parts: best for quick summaries.</td></tr>
+  <tr><td>Apple</td><td>On your Mac (needs Apple Intelligence turned on)</td><td>Free and private. Its memory is small, so long conversations are read in parts: best for shorter recordings.</td></tr>
   <tr><td>Ollama</td><td>On your Mac, with models you install from <a href="https://ollama.com">ollama.com</a></td><td>Free and private. On a 16 GB Mac, an 8B model such as qwen3:8b works well.</td></tr>
   <tr><td>Claude</td><td>Online, at Anthropic</td><td>The best notes, especially for long meetings. Opus, Sonnet or Haiku.</td></tr>
 </table>
-<p>Choose the usual one in <span class="ui">Settings › AI</span>. Greyed-out choices aren't set up or running yet, and say why.</p>
+<p>There's one AI for everything: choose it in <span class="ui">Settings › AI</span>. It checks who said what, finds sections and writes the notes. To use another for some recordings, choose it in a style's steps in Set up, or in Redo (they say <span class="ui">Same as Settings</span> otherwise). <span class="ui">Rewrite with…</span> writes one recording's notes with another. Greyed-out choices aren't set up or running yet, and say why.</p>
 
 <h3 id="claude">Using Claude</h3>
 <p>There are two ways to connect, in <span class="ui">Settings › AI › Claude › Connect with</span>:</p>
@@ -69,14 +84,10 @@
   <li><strong>API key</strong>: paste a key from <a href="https://console.anthropic.com">console.anthropic.com</a>. It's billed to your Anthropic account: an hour-long meeting costs a few cents with Haiku and around 20 to 30 cents with Opus. <span class="ui">Usage and Cost on Anthropic…</span> shows what it has actually cost.</li>
   <li><strong>Claude Code on this Mac</strong>: uses your Claude subscription instead, through Claude Code installed and signed in on your Mac. It counts towards your plan's usage limits.</li>
 </ul>
-<p>Before a transcript goes to Claude, AudioRoute asks. Choose <span class="ui">Send</span>, <span class="ui">Send, and Don't Ask Again</span>, or <span class="ui">Process on This Mac</span> to keep it on your Mac instead.</p>
+<p>The first time you choose Claude, AudioRoute asks whether transcripts may be sent to Anthropic. To take that back, turn off <span class="ui">Allowed to send transcripts to Claude</span> in <span class="ui">Settings › AI</span>: AudioRoute then asks again before sending anything, with <span class="ui">Send</span>, <span class="ui">Send, and Don't Ask Again</span>, or <span class="ui">Process on This Mac</span> to keep it on your Mac instead.</p>
 
 <h2 id="language">Language</h2>
 <p>Notes, section titles and recording names are written in the language of the conversation, worked out from its words. To always write them in one language, choose it in <span class="ui">Settings › AI › Language</span>.</p>
-
-<h2 id="prompts">Your own prompts</h2>
-<p>Click <span class="ui">Prompts…</span> beside <span class="ui">Write</span> to make your own kind of notes. Click <span class="ui">New Prompt</span>, give it a name and write the instructions, as you'd brief a colleague: "List every question the customer asked, and whether we answered it". You can choose an AI for each prompt, and whether it's for any recording, conversations only, or things you listened to.</p>
-<p>The built-in prompts can't be changed, but <span class="ui">Duplicate to Edit</span> gives you a copy to change. The AI always gets the transcript with names and times, and is asked to cite times so you can click them.</p>
 <footer class="pager"><a class="prev" href="recordings.html">← Transcripts and people</a><a class="next" href="screenshots.html">Screenshots →</a></footer>
 </main>
 </div>

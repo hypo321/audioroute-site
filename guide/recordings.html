@@ -33,7 +33,8 @@
 <figure class="shot "><a href="img/light/recording.png" class="zoom"><picture><source srcset="img/dark/recording.png" media="(prefers-color-scheme: dark)"><img src="img/light/recording.png" alt="A recording&#x27;s page: the people bar along the top, the player and waveform, the Transcript, Notes and Images tabs, and the transcript in columns" loading="lazy"></picture></a><figcaption>A call with Alex on the microphone and Priya and Tom on the call.</figcaption></figure>
 
 <h2 id="people-bar">Who spoke</h2>
-<p>Along the top is everyone in the recording, in their colour. Click someone's name to rename them, or right-click for more:</p>
+<p>First in the bar is what the recording is: something you <strong>took part</strong> in, or something you <strong>listened to</strong>, with its style if it had one (<span class="ui">1:1 meeting · took part</span>). Its notes, checking who said what and finding sections are done to suit it. Click it to change it; see <a href="notes.html#kind">Took part or listened to</a>.</p>
+<p>Then comes everyone in the recording, in their colour. Click someone's name to rename them, or right-click for more:</p>
 <ul>
   <li><strong>Confirm</strong> a name AudioRoute guessed (shown in italics, with a Confirm button). Guesses come from voices it knows and from the conversation, such as someone being greeted by name. A clear match with a voice it knows is confirmed for you.</li>
   <li><strong>This Is Me</strong>, if it's you and AudioRoute didn't know.</li>
@@ -41,7 +42,7 @@
   <li><strong>Make Anonymous</strong>, for someone it doesn't matter about (a waiter, a passer-by). Their voice is never learned or recognised, and they're shown in grey.</li>
   <li><strong>About…</strong> opens their page, with their voice and their other recordings.</li>
 </ul>
-<p>Once you've named someone, AudioRoute learns their voice and recognises them in later recordings.</p>
+<p>Once you've named someone, AudioRoute learns their voice and recognises them in later recordings. Someone who only said a word or two is still linked to the person you know with that name, so the recording shows on their page, though there's too little of their voice to learn from.</p>
 
 <h2 id="player">Playing it</h2>
 <p>The player has play (<kbd>Space</kbd>) with back and forward 10 seconds (<kbd>←</kbd> and <kbd>→</kbd>) either side. The waveform has a lane for each source, coloured by who's speaking: click anywhere on it to play from there, or click a lane's icon to hear only that source. Small cameras under the waveform show where screenshots were taken.</p>
@@ -55,10 +56,11 @@
   <li><strong>Conversation</strong>: one list, like a chat.</li>
 </ul>
 <figure class="shot "><a href="img/light/conversation.png" class="zoom"><picture><source srcset="img/dark/conversation.png" media="(prefers-color-scheme: dark)"><img src="img/light/conversation.png" alt="The transcript as a conversation: one list of lines, each with its speaker and time" loading="lazy"></picture></a><figcaption>The same call as a conversation.</figcaption></figure>
-<p>Above the transcript, AudioRoute shows the language it heard. Notes and titles are written in that language unless you choose another in <span class="ui">Settings › AI</span>. If Apple's recogniser was used on a conversation that isn't in English, it offers to <span class="ui">Transcribe Again with Parakeet</span>, which understands many languages.</p>
+<p>Notes and titles are written in the language AudioRoute heard, unless you choose another in <span class="ui">Settings › AI</span>.</p>
+<p>Now and then a suggestion appears at the top of the transcript: if Apple's recogniser was used on a conversation that doesn't sound like English, to transcribe it again with Parakeet, which understands many languages; or, after you've moved some lines to someone, to find more lines that sound like them. Each has a close button, and AudioRoute remembers that you closed it.</p>
 
 <h3 id="fix-who">Fixing who said a line</h3>
-<p>Right-click a line and choose <span class="ui">Said By</span>: anyone in the recording, <span class="ui">Someone You Know</span>, a <span class="ui">New Person…</span>, or <span class="ui">Anonymous</span>. Once you've moved a few lines, AudioRoute offers to find other lines that sound like the same person and lets you tick which to move.</p>
+<p>Right-click a line and choose <span class="ui">Said By</span>: anyone in the recording, <span class="ui">Someone You Know</span>, a <span class="ui">New Person…</span>, or <span class="ui">Anonymous</span>. Once you've moved a few lines, AudioRoute offers, at the top of the transcript, to find other lines that sound like the same person, and lets you tick which to move.</p>
 <p>If everything on one side belongs to the other (the microphone was on the left, say), <span class="ui">Swap Speakers</span> swaps them. If a source had more or fewer people than AudioRoute found, choose <span class="ui">More › Redo…</span> and change <span class="ui">How many people on each?</span>: it tells the voices apart again. See <a href="#redo">Redo</a>.</p>
 
 <h3 id="fix-words">Fixing words</h3>
@@ -74,6 +76,15 @@
 <p>AudioRoute divides a recording into sections: an introduction, each topic, any adverts or music, and the ending. They appear as a bar above the waveform. Click one to jump to it, or use <span class="ui">Previous Section</span> and <span class="ui">Next Section</span>. Right-click a section to rename it, change its kind, join it with the one before or after, or mark it as an advert or not. To start a new section at a particular line, right-click the line and choose <span class="ui">Start a New Section Here…</span>.</p>
 <p>Adverts can be skipped when playing: click the $ button at the start of the sections bar to turn this on or off. If AudioRoute isn't sure whether something is an advert, it asks.</p>
 
+<h2 id="messages">Messages about a recording</h2>
+<p>Each recording's page has its own message row, at the top of its page. It shows problems with that recording (a transcript that didn't finish, notes that couldn't be written), with <span class="ui">Try Again</span> where that can help; confirmations, such as <span class="ui">Saved to Google Docs</span> with <span class="ui">Open</span>; and progress, as a bar along the row's edge while it's being got ready.</p>
+<ul>
+  <li>One message shows at a time. If there are more, <span class="ui">1 of 3</span> and the arrows move through them.</li>
+  <li>Problems stay until you close them, or go by themselves once a later try works. Confirmations go after a few seconds.</li>
+  <li>A recording with a problem you haven't seen has a mark beside it in the sidebar.</li>
+</ul>
+<p>Messages about the whole app, and the recording being made, are in a row at the top of the window instead: see <a href="./#messages">Messages</a>.</p>
+
 <h2 id="tabs">Transcript, Notes and Images</h2>
 <p>Switch between the transcript, the <a href="notes.html">notes</a> and, if you took screenshots, the <a href="screenshots.html#images-tab">Images</a> tab with the buttons under the player.</p>
 
@@ -83,7 +94,6 @@
   <tr><td>Rename…</td><td>Change its title. New recordings are named from their notes.</td></tr>
   <tr><td>Show in Finder</td><td>The recording's folder, with its audio and everything AudioRoute made from it.</td></tr>
   <tr><td>Trim…</td><td>Cut off the start or end. See <a href="#trim">Trimming</a>.</td></tr>
-  <tr><td>Show Screenshots in Finder</td><td>The screenshots taken while recording, if there are any.</td></tr>
   <tr><td>Redo…</td><td>Do some of its steps again, or start over from the audio. See <a href="#redo">Redo</a>.</td></tr>
   <tr><td>Move to Trash</td><td>Delete the recording. It goes to the Trash, so you can get it back from there.</td></tr>
 </table>
@@ -92,10 +102,11 @@
 <figure class="shot medium"><a href="img/light/redo.png" class="zoom"><picture><source srcset="img/dark/redo.png" media="(prefers-color-scheme: dark)"><img src="img/light/redo.png" alt="The Redo sheet: the same steps as Set up, with what&#x27;s out of date ticked and a line under each saying why, and Start Over at the bottom" loading="lazy"></picture></a><figcaption>Redo on a recording that's up to date, so nothing is ticked. Anything out of date would be ticked already, with a line saying why.</figcaption></figure>
 <p>Choose <span class="ui">More › Redo…</span> to do some of a recording's steps again. It has the same steps as <a href="recording.html#set-up">Set up</a>: transcribe (and in which language), identify who's speaking (and how many people were on each source), find sections, and write notes, with the AI to use.</p>
 <ul>
-  <li><strong>What's out of date is already ticked</strong>, with a line under it saying why: sections that were never found, notes written before it was last transcribed, or notes quoting lines whose speaker has since changed. If nothing is out of date, nothing is ticked and it says so.</li>
+  <li><strong>What's out of date is already ticked</strong>, with a line under it saying why: sections that were never found, notes written before it was last transcribed, notes quoting lines whose speaker has since changed, or notes written as the other kind of recording. If nothing is out of date, nothing is ticked and it says so.</li>
   <li><strong>Anything you leave unticked stays as it is</strong>, including names and corrections you've made.</li>
   <li><strong>Transcribing again</strong> also works out who's speaking, finds the sections and rewrites the notes, if it has any. Do it after adding names to listen for, or with Parakeet for a conversation that isn't in English.</li>
-  <li><strong>Notes</strong> start with the prompt and AI used last time, so they match what was there.</li>
+  <li><strong>Notes</strong> are written again in their three parts. The ones they replace are kept under <a href="notes.html#rewrite">Earlier notes</a>.</li>
+  <li><strong>The AI</strong> is <span class="ui">Same as Settings</span> unless you choose another for this recording.</li>
 </ul>
 <p>Click <span class="ui">Redo</span> to start. It runs like any other recording being got ready, one at a time.</p>
 <p><strong>Start Over…</strong>, at the bottom of the sheet, removes the transcript, who said what, names, questions, corrections and notes, and processes it again from the audio as if it were new. Voices of people you know are still recognised. Nothing is removed until you click <span class="ui">Start Over</span>, and <span class="ui">Back</span> returns to Redo. Starting over can't be undone.</p>

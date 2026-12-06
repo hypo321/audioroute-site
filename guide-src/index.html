@@ -8,7 +8,7 @@
   <li><strong>Records</strong> your microphone and the sound your Mac plays (a video call, a podcast, any app), each on its own track.</li>
   <li><strong>Transcribes</strong> it on your Mac. Your audio never leaves your computer to be turned into text.</li>
   <li><strong>Works out who said what</strong>, telling voices apart and recognising people it has heard before.</li>
-  <li><strong>Writes notes</strong>: minutes with actions, a summary, or your own kind of notes, with the AI you choose.</li>
+  <li><strong>Writes notes</strong> in three parts (a summary, the next steps and full notes) with the AI you choose.</li>
   <li><strong>Keeps screenshots</strong> you take during a call next to what was being said at the time.</li>
   <li><strong>Saves to Google Docs</strong>, or exports text, subtitles and chapters, when you want to share.</li>
 </ul>
@@ -17,10 +17,10 @@
 <ul class="cards">
   <li><a href="recording.html"><b>Recording</b><span>Just record, or set up a meeting, call or voice note.</span></a></li>
   <li><a href="recordings.html"><b>Transcripts and people</b><span>Play, read and correct a recording.</span></a></li>
-  <li><a href="notes.html"><b>Notes</b><span>Minutes, summaries and your own prompts.</span></a></li>
+  <li><a href="notes.html"><b>Notes</b><span>Summary, next steps and full notes.</span></a></li>
   <li><a href="screenshots.html"><b>Screenshots</b><span>Capture slides and screens while you record.</span></a></li>
   <li><a href="sharing.html"><b>Saving and sharing</b><span>Google Docs, exports and chapters.</span></a></li>
-  <li><a href="library.html"><b>Your library</b><span>Groups, search and finding things again.</span></a></li>
+  <li><a href="library.html"><b>Your library</b><span>Groups, search and importing audio.</span></a></li>
   <li><a href="people.html"><b>People and voices</b><span>Names, To Check and the voice map.</span></a></li>
   <li><a href="other-macs.html"><b>More than one Mac</b><span>One library across your Macs.</span></a></li>
   <li><a href="settings.html"><b>Settings</b><span>Every pane, and what to change.</span></a></li>
@@ -47,10 +47,10 @@
   <tr><td>Microphone</td><td>Recording you, and any other microphone you choose.</td></tr>
   <tr><td>System audio recording</td><td>Recording what your Mac plays: the other side of a call, a video, an app.</td></tr>
   <tr><td>Speech recognition</td><td>Apple's speech recogniser, if you use it. It runs on your Mac.</td></tr>
-  <tr><td>Screen Recording</td><td>Only for <a href="screenshots.html">screenshots</a> while you record.</td></tr>
+  <tr><td>Notifications</td><td>Asking "Still recording?" when AudioRoute is behind other apps.</td></tr>
   <tr><td>Local Network</td><td>Only if you <a href="other-macs.html">join your Macs together</a>.</td></tr>
 </table>
-<p>AudioRoute only listens to your microphone while you're setting up a recording or recording. It doesn't listen while it's just open.</p>
+<p>AudioRoute only listens to your microphone while you're setting up a recording or recording. It doesn't listen while it's just open. <a href="screenshots.html">Screenshots</a> need no permission: you choose what to capture in macOS's own picker.</p>
 
 <h3>Your name</h3>
 <p>AudioRoute names you on your own microphone in every recording, starting with your Mac account's first name. To change it, open <span class="ui">Settings › Transcription</span>.</p>
@@ -73,6 +73,15 @@
   <li><strong>To Check</strong> appears when there's something for you to confirm, such as a name AudioRoute guessed.</li>
   <li>The back and forward arrows in the toolbar move between the pages you've visited.</li>
 </ul>
+
+<h2 id="messages">Messages</h2>
+<p>When AudioRoute needs to tell you something, it uses one row at the top of the window rather than a pile of banners. It shows questions ("Still recording?"), choices (such as recordings that weren't finished when AudioRoute last closed), problems (a missing microphone, with a button to open the right settings) and confirmations.</p>
+<ul>
+  <li>One message shows at a time, the most important first. If there are more, <span class="ui">1 of 3</span> and the arrows move through them.</li>
+  <li>Problems stay until you close them, or go by themselves once they're put right: turn the microphone on in System Settings, say, and the problem goes, with a few seconds' word that it's fixed.</li>
+  <li>Confirmations go by themselves after a few seconds.</li>
+</ul>
+<p>Messages about one recording are on that recording's own page instead: see <a href="recordings.html#messages">Messages about a recording</a>. Suggestions, such as trimming silence, are quiet lines where they apply, each with a close button.</p>
 
 <h2 id="privacy">Your privacy</h2>
 <p>Recordings, transcripts and voices stay on your Mac. Transcription always happens on your Mac. Notes are written by the AI you choose: Apple's on-device model and Ollama run on your Mac, while Claude is online and AudioRoute asks before it sends a transcript there. Saving to Google Docs only happens when you ask. See the <a href="../privacy.html">privacy policy</a>.</p>
