@@ -36,12 +36,20 @@
 </ol>
 <p>AudioRoute needs macOS 26 or later.</p>
 
-<h2 id="first-open">The first time you open it</h2>
-<h3>Speech and voice models</h3>
-<p>AudioRoute transcribes and tells voices apart on your Mac, using a few models that it downloads once and then uses offline. The first time, it lists them with their sizes (the main speech model is about 600 MB). Untick anything you don't want now: it's offered again the first time a recording needs it, or from <span class="ui">AudioRoute › Download Models…</span>.</p>
+<h2 id="set-up">Setting up this Mac</h2>
+<shot name="set-up-permissions" alt="Set Up This Mac: six steps down the side, and the Permissions step with Microphone, Sound your Mac plays and Notifications, each with Allow…">Set Up This Mac, on its Permissions step.</shot>
+<p>The first time you open AudioRoute on a Mac with no recordings, <strong>Set Up This Mac</strong> opens and goes through everything AudioRoute needs, in six steps. Every step is optional and is the same setting as in Settings, so you can change any of it later. <span class="ui">Continue</span> and <span class="ui">Back</span> move between steps; <span class="ui">Finish Later</span> closes it.</p>
+<ol class="steps">
+  <li><strong>Welcome</strong>: what AudioRoute should call you. You're named this in every recording, and recognised on your microphone by your voice.</li>
+  <li><strong>Permissions</strong>: the <strong>Microphone</strong>, the <strong>Sound your Mac plays</strong> (macOS calls it System Audio Recording) and, if you like, <strong>Notifications</strong>, for asking "Still recording?" when AudioRoute is behind other windows. Click <span class="ui">Allow…</span> for macOS's own question. If one has been turned off, <span class="ui">Open System Settings</span> takes you there, and the step updates when you come back.</li>
+  <li><strong>Transcription</strong>: the speech and voice models, with their sizes (the main speech model is about 600 MB). They download once and then work offline. You can carry on with the next steps while they download, and anything you leave out is offered again when a recording needs it.</li>
+  <li><strong>AI and notes</strong>: whether Apple's on-device model, Claude and Ollama are ready, connecting Claude with Claude Code or an API key, and which one writes your notes. See <a href="notes.html#ai">Which AI writes them</a>.</li>
+  <li><strong>Mac mini</strong>: if another of your Macs, such as a Mac mini at home, keeps your AudioRoute library, click <span class="ui">Yes, Join It</span> to join it. If not, just press Continue: AudioRoute works fully on one Mac. See <a href="other-macs.html">More than one Mac</a>.</li>
+  <li><strong>Updates</strong>: where updates come from. Paste the updates key you were given, if any, choose whether to check automatically, and click <span class="ui">Check Now</span>. See <a href="help.html#updates">Updates</a>.</li>
+</ol>
+<p>Open it again any time with <span class="ui">AudioRoute › Set Up This Mac…</span>. On a Mac that was already in use before it existed, the New Recording page suggests it once ("Check this Mac's setup?"); close the suggestion and it doesn't come back.</p>
 
-<h3>Permissions</h3>
-<p>macOS asks for each of these the first time AudioRoute needs it:</p>
+<h3 id="permissions">Permissions</h3>
 <table>
   <tr><th>Permission</th><th>What it's for</th></tr>
   <tr><td>Microphone</td><td>Recording you, and any other microphone you choose.</td></tr>
@@ -50,10 +58,7 @@
   <tr><td>Notifications</td><td>Asking "Still recording?" when AudioRoute is behind other apps.</td></tr>
   <tr><td>Local Network</td><td>Only if you <a href="other-macs.html">join your Macs together</a>.</td></tr>
 </table>
-<p>AudioRoute only listens to your microphone while you're setting up a recording or recording. It doesn't listen while it's just open. <a href="screenshots.html">Screenshots</a> need no permission: you choose what to capture in macOS's own picker.</p>
-
-<h3>Your name</h3>
-<p>AudioRoute names you on your own microphone in every recording, starting with your Mac account's first name. To change it, open <span class="ui">Settings › Transcription</span>.</p>
+<p>If you skip one in Set Up This Mac, macOS asks the first time AudioRoute needs it. AudioRoute only listens to your microphone while you're setting up a recording or recording. It doesn't listen while it's just open. <a href="screenshots.html">Screenshots</a> need no permission: you choose what to capture in macOS's own picker.</p>
 
 <h2 id="first-recording">Your first recording</h2>
 <ol class="steps">
