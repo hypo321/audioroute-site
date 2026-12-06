@@ -32,6 +32,7 @@
 <p class="lead">Keeping AudioRoute up to date, what to do when something isn't right, and every keyboard shortcut.</p>
 <h2 id="updates">Updates</h2>
 <p>Choose <span class="ui">AudioRoute › Check for Updates…</span>. If there's a newer version, click <span class="ui">Install and Relaunch</span>: AudioRoute downloads it, checks it's signed the same way as your copy (so macOS keeps its permissions), swaps it in and opens again. Your recordings, people and settings are kept. If you're recording, the update waits until you've finished.</p>
+<p>The update window lists what's new in every version since yours, newest first, not just the latest. After updating, AudioRoute opens where it was, on the same screen, and shows the same list.</p>
 <p>AudioRoute also checks once a day by itself. Turn this off with <span class="ui">Check for updates automatically</span> in the same window. <span class="ui">Skip This Version</span> stops it offering one particular version.</p>
 
 <h3 id="updates-key">Where updates come from</h3>
@@ -58,10 +59,16 @@
 <p>Add them in <span class="ui">Settings › Transcription › Words and names</span>, make sure Parakeet is the recogniser, then choose <span class="ui">More › Redo…</span> and tick <span class="ui">Transcribe</span>.</p>
 
 <h3>Notes won't write</h3>
-<p>The notes area says why. Usually: Apple Intelligence isn't turned on, Ollama isn't running, there's no Claude API key, or Claude Code isn't installed, signed in, or has reached its usage limit. Choose another AI under <span class="ui">Using</span>, or fix it in <span class="ui">Settings › AI</span>.</p>
+<p>The notes area says why. Usually: Apple Intelligence isn't turned on, Ollama isn't running, there's no Claude API key, or Claude Code isn't installed, signed in, or has reached its usage limit. The recording's message row also says what went wrong, with <span class="ui">Try Again</span>. Choose another AI with <span class="ui">Rewrite with…</span> (or <span class="ui">Write with another AI…</span>), or fix it in <span class="ui">Settings › AI</span>.</p>
 
 <h3>A recording is taking a long time</h3>
 <p>The getting-ready screen shows how long each step usually takes on your Mac, and says if a step is taking longer than usual. <span class="ui">Cancel</span> stops it and opens the recording, which is already saved; anything not done can be done from its page. <span class="ui">Stop All Processing</span> (<kbd>⇧</kbd><kbd>⌘</kbd><kbd>.</kbd>) stops everything AudioRoute is working on, but never a recording in progress.</p>
+
+<h3>The screenshot keys do something else</h3>
+<p>They only take a screenshot while you're recording; between recordings they do what they normally do in the app in front. If they clash with something during a call, choose other keys in <span class="ui">Settings › General › Screenshot shortcut</span>.</p>
+
+<h3>A message won't go away</h3>
+<p>Problems stay until you close them (the ✕ on the message row) or until they're put right. Close it if you've dealt with it some other way.</p>
 
 <h3>A model download failed</h3>
 <p>Click <span class="ui">Retry</span>, or choose <span class="ui">AudioRoute › Download Models…</span> later. Until Parakeet is downloaded, Apple's recogniser is used.</p>
@@ -77,7 +84,8 @@
   <tr><th>Keys</th><th>What they do</th></tr>
   <tr><td><kbd>⌘</kbd><kbd>R</kbd></td><td>Start or stop recording</td></tr>
   <tr><td><kbd>⇧</kbd><kbd>⌘</kbd><kbd>R</kbd></td><td>Pause or resume recording</td></tr>
-  <tr><td><kbd>⇧</kbd><kbd>⌘</kbd><kbd>S</kbd></td><td>Take a screenshot while recording</td></tr>
+  <tr><td><kbd>⇧</kbd><kbd>⌘</kbd><kbd>S</kbd></td><td>Take a screenshot while recording, from any app (change the keys in <span class="ui">Settings › General</span>)</td></tr>
+  <tr><td><kbd>⇧</kbd><kbd>⌘</kbd><kbd>I</kbd></td><td>Import audio</td></tr>
   <tr><td><kbd>⇧</kbd><kbd>⌘</kbd><kbd>M</kbd></td><td>Switch between the mini window and the full window while recording</td></tr>
   <tr><td><kbd>Space</kbd></td><td>Play or pause</td></tr>
   <tr><td><kbd>←</kbd> <kbd>→</kbd></td><td>Back or forward 10 seconds</td></tr>

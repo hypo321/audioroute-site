@@ -33,14 +33,16 @@
 <figure class="shot "><a href="img/light/images.png" class="zoom"><picture><source srcset="img/dark/images.png" media="(prefers-color-scheme: dark)"><img src="img/light/images.png" alt="The Images tab: a slide from the call with what was being said shown over it as a subtitle, and video-style controls" loading="lazy"></picture></a><figcaption>The Images tab plays the recording over the screenshots, with what's said as subtitles.</figcaption></figure>
 
 <h2 id="take">Taking a screenshot</h2>
-<p>While recording, click the camera button beside Pause, press <kbd>⇧</kbd><kbd>⌘</kbd><kbd>S</kbd>, or use the camera in the mini window. It's also in the menu bar as <span class="ui">Take Screenshot</span>.</p>
-<p>AudioRoute's own windows are left out, so you get the call or slides behind them.</p>
+<p>While recording, click the camera button beside Pause, use the camera in the mini window, or press <kbd>⇧</kbd><kbd>⌘</kbd><kbd>S</kbd>. The keys work from any app, so you can stay in your call or your slides. They only take a screenshot while you're recording: between recordings, the same keys do what they normally do. It's also in the menu bar as <span class="ui">Take Screenshot</span>.</p>
+<p>The camera shows how many you've taken in this recording.</p>
 
-<h3 id="what">Whole screen or one window</h3>
-<p>Use the small menu under the camera button (beside it in the mini window) to choose what screenshots take: <strong>the whole screen</strong>, across every display, or <strong>one window</strong>, such as the meeting app or the presentation. A window is captured even when other windows cover it.</p>
+<h3 id="pick">Choosing the window or display</h3>
+<p>The first time you take a screenshot in a recording, macOS's own picker opens. Choose a window (the meeting app, the presentation) or a whole display. That screenshot is taken, and every later one in the same recording takes the same thing, even if other windows cover it.</p>
+<p>To pick something else, click the small arrow beside the camera. The choice is forgotten when the recording stops, so the next recording asks again.</p>
+<p>Because you choose in macOS's own picker, AudioRoute doesn't need Screen Recording permission.</p>
 
-<h3 id="permission">Screen Recording permission</h3>
-<p>Screenshots need macOS's Screen Recording permission. The first time you take one, macOS asks. If it isn't on, AudioRoute tells you where to turn it on, with a button to open System Settings. You can check and allow it before a call in <span class="ui">Settings › General</span>. After turning it on, macOS may need AudioRoute to be reopened.</p>
+<h3 id="shortcut">Changing the keys</h3>
+<p>If <kbd>⇧</kbd><kbd>⌘</kbd><kbd>S</kbd> clashes with something you use during calls, open <span class="ui">Settings › General</span>, click the keys beside <span class="ui">Screenshot shortcut</span>, and press the ones you want. They need <kbd>⌘</kbd> or <kbd>⌃</kbd>. <span class="ui">Reset</span> goes back to <kbd>⇧</kbd><kbd>⌘</kbd><kbd>S</kbd>.</p>
 
 <h2 id="images-tab">The Images tab</h2>
 <p>A recording with screenshots has an <strong>Images</strong> tab beside Transcript and Notes. It shows each screenshot from the moment it was taken, with what's being said laid over the bottom like a subtitle, so you can watch the call back like a video.</p>
@@ -48,15 +50,15 @@
   <li><kbd>[</kbd> and <kbd>]</kbd> go to the screenshot before or after, and play from there.</li>
   <li><strong>Full screen</strong> (or a double-click) shows it like a video, with play and pause, back and forward 10 seconds, the previous and next image, and a scrubber. The controls fade while it plays and come back when you move the pointer.</li>
   <li>The captions button changes the subtitle's size and how high it sits.</li>
+  <li>The <span class="ui">…</span> button (or right-clicking the picture) has <span class="ui">Copy Image</span>, <span class="ui">Show in Finder</span>, and <span class="ui">Delete Screenshot…</span> for one taken by mistake. Deleting asks first, and the screenshot goes to the Trash.</li>
+  <li>A screenshot of several displays has a small <span class="ui">1/2</span> button to show each display in turn.</li>
 </ul>
 
 <h2 id="finding">Finding a screenshot</h2>
 <p>Screenshots are marked by small cameras wherever their moment appears: under the waveform, in their own column before the times in the transcript, and beside the nearest point in the notes. Point at a camera to see a preview, and click it to open that screenshot in the Images tab.</p>
 
-<h2 id="viewer">Looking through them</h2>
-<figure class="shot medium"><a href="img/light/screenshot-viewer.png" class="zoom"><picture><source srcset="img/dark/screenshot-viewer.png" media="(prefers-color-scheme: dark)"><img src="img/light/screenshot-viewer.png" alt="The screenshot viewer: one screenshot large, with Previous, Next, Play from Here, Show in Finder and Delete" loading="lazy"></picture></a><figcaption>The <span class="ui">Screenshots</span> button in the toolbar opens them one at a time.</figcaption></figure>
-<p>Click <span class="ui">Screenshots</span> in a recording's toolbar to page through them with <kbd>←</kbd> and <kbd>→</kbd>. <span class="ui">Play from Here</span> plays the recording from when it was taken. <span class="ui">Delete</span> (<kbd>⌘</kbd><kbd>⌫</kbd>) removes one taken by mistake; it goes to the Trash.</p>
-<p>The files are kept in a <code>screenshots</code> folder in the recording's folder, named by how far into the recording they were taken (<span class="ui">More › Show Screenshots in Finder</span>). If you trim the recording, their times move to match.</p>
+<h2 id="export">Saving them elsewhere</h2>
+<p>Choose <span class="ui">Share › Export Screenshots…</span> to save a copy of all of a recording's screenshots in a new folder where you choose, named after the recording. Each file is named by how far into the recording it was taken. If you trim the recording, their times move to match.</p>
 
 <h2 id="google-docs">In Google Docs</h2>
 <p>When you <a href="sharing.html#google-docs">save a recording to Google Docs</a>, the screenshots go into the Full notes, under the part of the notes about what was being said when each was taken. Screenshots taken during an advert are left out.</p>
