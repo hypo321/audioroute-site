@@ -1,0 +1,41 @@
+<!-- title: Across your recordings -->
+<!-- intro: Each recording has its own notes. These bring them together: every next step in one list, what you last talked about with someone, search by meaning, and questions answered from all your recordings. -->
+
+<h2 id="next-steps">Next Steps</h2>
+<p>Every recording's notes end with its <a href="notes.html#three-parts">next steps</a>: who's doing what. <strong>Next Steps</strong> in the sidebar (<kbd>⇧</kbd><kbd>⌘</kbd><kbd>J</kbd>) gathers them from all your conversations into one list, grouped by person: your own first, then whoever has most still to do. Its count in the sidebar is how many are still open.</p>
+<ul>
+  <li><strong>Tick a step off</strong> with its circle when it's done. Ticks go to your <a href="other-macs.html">other Mac</a> too. <span class="ui">Show Done</span> brings back the ones you've ticked.</li>
+  <li><strong>Click a step</strong>, or the recording's name under it, to open that recording's notes. The time beside it plays the moment it was agreed.</li>
+  <li><strong>Click a person's name</strong> to open their page.</li>
+  <li>If something isn't really a next step, choose <span class="ui">Not a Next Step</span> from its <span class="ui">…</span> menu (or right-click it), and it leaves the list.</li>
+  <li>Steps from the last month are listed. Older ones that are still open wait under <span class="ui">Older than a month</span>, where <span class="ui">Mark All Older as Done</span> ticks them all off at once.</li>
+</ul>
+<p>Only conversations you took part in have next steps. Something you listened to has <span class="ui">To follow up</span> in its notes instead, which stays there.</p>
+
+<h2 id="last-time">Last time, and what's open</h2>
+<p>A person's page now starts with what you have going on with them:</p>
+<ul>
+  <li><strong>Last time</strong>: the summary of your latest recording with them, with its name and date. Click the name to open its notes.</li>
+  <li><strong>Open with</strong> them: the next steps still open between you, which you can tick off there too. <span class="ui">Show All</span> opens the Next Steps list.</li>
+</ul>
+<p>Your own page doesn't have these: you're in every recording, and your steps are at the top of Next Steps. See <a href="people.html#person">A person's page</a>.</p>
+
+<h2 id="search">Search by meaning</h2>
+<p>Search (<kbd>⌘</kbd><kbd>F</kbd>) first shows exact matches: recordings and people with your words in them. Under those, <strong>Closest in Meaning</strong> shows moments that say the same thing in other words, or in another language. Search for "money worries", say, and it can find "we can't afford the new roof". Each result shows its first words, who said it and when; click it to play from that moment.</p>
+<p>This uses a search model that runs on your Mac. It's downloaded once (343 MB): click <span class="ui">Find by meaning too: download the search model</span> under the search results, or tick <span class="ui">Search by meaning</span> in <span class="ui">AudioRoute › Download Models…</span>. Until then the heading says <span class="ui">Related</span>, and lists passages that share your words in other forms ("garden" finds "gardening").</p>
+<p>The first search after opening AudioRoute takes a few seconds while the model loads. Nothing you search for leaves your Mac.</p>
+
+<h2 id="ask">Ask Your Recordings</h2>
+<p>Type a question in Search, such as <em>What did Tom say about the boiler?</em>, and <span class="ui">Ask Your Recordings</span> appears at the top of the results. Click it. (Something that doesn't read as a question gets <span class="ui">Ask Your Recordings about…</span> at the foot of the results instead.)</p>
+<ol class="steps">
+  <li>AudioRoute finds the passages that fit best, on your Mac. If the question names someone or a time ("Priya", "last week", "in November"), it looks only there, and says so under the question.</li>
+  <li>Only those passages go to your <a href="notes.html#ai">AI</a>, which answers from them alone.</li>
+  <li>Each point in the answer has a number. Click it to open that recording at that moment. Under the answer, <span class="ui">Drew on</span> lists every recording it used.</li>
+</ol>
+<p>Ask another question in the box at the top. Your last 20 questions are kept under <span class="ui">Recent questions</span>, on this Mac only.</p>
+<p>Apple's on-device model and Ollama answer without anything leaving your Mac. Apple's model can only read a few passages, so its answers are shorter. With Claude:</p>
+<ul>
+  <li>The first question asks before anything is sent, because one question can send passages from several recordings. <span class="ui">Ask on This Mac Instead</span> uses Apple's model or Ollama.</li>
+  <li>Recordings that have never been sent to Claude, or that you chose to keep on this Mac, are left out, and the answer says how many were.</li>
+</ul>
+<p>Ask works best with the search model downloaded: without it, it only finds passages that share words with your question.</p>

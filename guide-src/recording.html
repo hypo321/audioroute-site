@@ -44,12 +44,22 @@
 
 <h3 id="mini-window">The mini window</h3>
 <shot name="mini-window" alt="The mini window: a small floating window showing the time, the latest line of the transcript, and Screenshot and Stop buttons" size="small">The mini window stays on top of your other windows during a call.</shot>
-<p>Click <span class="ui">Mini Window</span> or press <kbd>⇧</kbd><kbd>⌘</kbd><kbd>M</kbd> to shrink AudioRoute to a small window that floats over your call, showing the latest line, a screenshot button and Stop. To always switch to it when you start recording, turn on <span class="ui">Switch to the mini window</span> in <span class="ui">Settings › General</span>. While recording, a glow runs round its edge so you can see at a glance that it's on. If you close the main window while recording, the recording carries on in the mini window.</p>
+<p>Click <span class="ui">Mini Window</span> or press <kbd>⇧</kbd><kbd>⌘</kbd><kbd>M</kbd> to shrink AudioRoute to a small window that floats over your call, showing the latest line, a screenshot button and Stop. To always switch to it when you start recording, turn on <span class="ui">Switch to the mini window</span> in <span class="ui">Settings › General</span>. While recording, a glow runs round its edge so you can see at a glance that it's on. If you close the main window while recording, the recording carries on in the mini window. If something goes wrong, such as a microphone being unplugged, the mini window says so, with the button to put it right.</p>
 
 <h3 id="still-recording">Still recording?</h3>
 <p>Forgot to stop after a call? When nothing has been heard for 5 minutes, AudioRoute asks whether you're still recording, with a sound, and counts down a minute. Click <span class="ui">Keep Recording</span> to carry on (or just start talking). If nobody answers, it stops by itself and cuts off the quiet at the end. A fan or a noisy room counts as quiet.</p>
 <p>If AudioRoute is behind other apps, the question also comes as a Mac notification, with <span class="ui">Keep Recording</span> and <span class="ui">Stop Now</span>, so you can answer without switching. (The first time you record, macOS asks whether AudioRoute may show notifications.)</p>
 <p>It also reminds you every hour that it's still recording. Change both in <span class="ui">Settings › General</span>.</p>
+
+<h3 id="safety">If something goes wrong while recording</h3>
+<p>AudioRoute looks after a recording while it's being made, and tells you at once if something needs you: in the message row at the top of the window, in the <a href="#mini-window">mini window</a> with the same button, and as a Mac notification, even when AudioRoute is in front.</p>
+<ul>
+  <li><strong>Your Mac stays awake</strong> from the moment you press Record until the recording has been got ready, so it won't go to sleep in the middle of a long call.</li>
+  <li><strong>A microphone unplugged.</strong> If a microphone you're recording is unplugged or goes away, AudioRoute says which one went quiet and when. The rest of the recording carries on. Plug it back in and it's picked up again, or click <span class="ui">Use</span> with another microphone's name (such as the built-in one) to carry on with that. If you switched, <span class="ui">Use … Again</span> appears when yours comes back. The time it was away is silent in the recording. Only microphones that are really there are offered.</li>
+  <li><strong>Running out of space.</strong> AudioRoute checks the free space on your disk as a recording starts and every minute after. If there isn't room for a few minutes of recording it won't start. When there's less than about an hour left it warns you, so you can empty the Bin or move files elsewhere, and again when it's down to minutes. Just before the disk is full, it stops the recording itself and keeps everything up to then.</li>
+  <li><strong>Saving fails.</strong> If the recording can't be written (a disk that went away, say), AudioRoute says so straight away. What was recorded up to then is safe: stop, put it right, and record again.</li>
+  <li><strong>No sound at all.</strong> If nothing reaches AudioRoute from any source for a few seconds, it says so, with <span class="ui">Start Listening Again</span>.</li>
+</ul>
 
 <h2 id="when-you-stop">When you stop</h2>
 <h3>After Just record</h3>

@@ -1,0 +1,46 @@
+<!-- title: Google accounts and calendars -->
+<!-- intro: Connect one Google account or several, such as personal and work. AudioRoute can save notes to each one's Google Docs and, if you like, read its calendars to know which meeting you're recording. -->
+
+<h2 id="accounts">Your Google accounts</h2>
+<p>Google accounts are in <span class="ui">Settings › General › Google Accounts</span>, one line each.</p>
+<ol class="steps">
+  <li>Click <span class="ui">Connect…</span> (or <span class="ui">Add Account…</span> for another one).</li>
+  <li>Sign in on Google's own page in your browser, and allow AudioRoute to make docs in your Drive.</li>
+  <li>Back in AudioRoute, the account appears with its email address.</li>
+</ol>
+<p><span class="ui">Disconnect</span> on an account's line ends AudioRoute's access to it. Docs already saved stay in its Drive.</p>
+<p>AudioRoute only sees the docs it makes, in an <strong>AudioRoute</strong> folder in your Drive, and only reads calendars: it never changes them. Each Mac connects its own accounts; they aren't shared with your other Macs.</p>
+
+<h3 id="which-docs">Which account Google Docs uses</h3>
+<p>With more than one account, choose the usual one under <span class="ui">Google Docs saves to</span>. Then:</p>
+<ul>
+  <li><span class="ui">Share › Save to Google Docs</span> lists your accounts, the one it would use first at the top. Pick another for just this recording.</li>
+  <li><span class="ui">Update Google Doc</span> always uses the account the doc is in.</li>
+  <li>A recording of a meeting from one account's calendar saves to that account (your work meeting goes to your work Drive), unless you pick another.</li>
+</ul>
+<p>See <a href="sharing.html#google-docs">Google Docs</a> for what goes in the doc.</p>
+
+<h2 id="calendars">Reading your calendars</h2>
+<p>Each account's line has a calendars menu. Turn on <span class="ui">Read Calendars</span> in it to let AudioRoute see that account's meetings.</p>
+<ol class="steps">
+  <li>Your browser opens to sign in to Google again, this time also allowing AudioRoute to see your calendars.</li>
+  <li>Google warns that it <strong>hasn't verified this app</strong>. That's because AudioRoute is a private app, not one Google has reviewed. Click <span class="ui">Advanced</span>, then the link to go on to AudioRoute, and allow it.</li>
+  <li>macOS may ask whether AudioRoute can show notifications, for the <a href="#notifications">meeting notifications</a>.</li>
+</ol>
+<p>Then choose, under <span class="ui">Calendars That Count</span> in the same menu, which of the account's calendars it should look at: your own, and any others such as a shared work calendar. The menu's label says what's on, kept short: <span class="ui">Main</span> for just your own calendar, <span class="ui">Main + 2</span> for yours and two others, or <span class="ui">Calendars Off</span>.</p>
+<p>Only meetings that look like calls count: ones at a set time, with other people invited or a video call link. All-day events, and meetings you've said you won't go to, are left out.</p>
+
+<h2 id="meetings">Recording a meeting</h2>
+<p>When you start a recording during a meeting on your calendar (or up to 10 minutes before it):</p>
+<ul>
+  <li>The recording is <strong>named after the meeting</strong>.</li>
+  <li>The people invited are offered as the <strong>people on the call</strong>, matched to people AudioRoute already knows. It remembers their email addresses, so they're found again next time even if their name is written differently.</li>
+  <li>It's saved to Google Docs with the meeting's own account (see <a href="#which-docs">above</a>).</li>
+</ul>
+
+<h2 id="notifications">Meeting notifications</h2>
+<ul>
+  <li><strong>Offer to record.</strong> When a meeting starts, a notification asks <span class="ui">Record "Weekly catch-up"?</span>, saying who it's with. Click <span class="ui">Record</span> to start, or <span class="ui">Not This One</span>. Nothing records until you click Record.</li>
+  <li><strong>Before you meet.</strong> About 10 minutes before a meeting with people you've recorded before, a notification reminds you what you discussed last time and what's still open with them, from <a href="across.html#last-time">their pages</a>. Click it to open the first person's page.</li>
+</ul>
+<p>Turn either off in <span class="ui">Settings › General › Meeting notifications</span>.</p>
