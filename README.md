@@ -11,3 +11,5 @@ The public pages for AudioRoute, served by GitHub Pages from `main`: https://hyp
   copy `build/guide-pictures/{light,dark}/*.png` here, and rebuild.
 
 The page order and titles are in `PAGES` at the top of `tools/build_guide.py`.
+
+GitHub Pages publishes `main` on every push; a deploy stuck in the queue can be replaced by pushing again.
