@@ -38,9 +38,18 @@
 <p>While recording, click the camera button beside Pause, use the camera in the mini window, or press <kbd>⇧</kbd><kbd>⌘</kbd><kbd>S</kbd>. The keys work from any app, so you can stay in your call or your slides. They only take a screenshot while you're recording: between recordings, the same keys do what they normally do. It's also in the menu bar as <span class="ui">Take Screenshot</span>.</p>
 <p>The camera shows how many you've taken in this recording.</p>
 
+<h3 id="keep">Keep or delete as you go</h3>
+<figure class="shot small"><a href="img/light/screenshot-toast.png" class="zoom"><picture><source srcset="img/dark/screenshot-toast.png" media="(prefers-color-scheme: dark)"><img src="img/light/screenshot-toast.png" alt="A small thumbnail of the screenshot just taken, with when in the recording it was taken, a green tick and a cross" loading="lazy"></picture></a><figcaption>The thumbnail at the bottom right of the screen.</figcaption></figure>
+<p>After each screenshot, a thumbnail slides in at the bottom right of the screen. Click the tick to keep it, or the cross to send it to the Trash (it's taken out of the recording too). Leave it alone and after 5 seconds it's kept and slides away. While the pointer is over it, it waits.</p>
+
 <h3 id="pick">Choosing the window or display</h3>
 <p>The first time you take a screenshot in a recording, macOS's own picker opens. Choose a window (the meeting app, the presentation) or a whole display. That screenshot is taken, and every later one in the same recording takes the same thing, even if other windows cover it.</p>
-<p>To pick something else, click the small arrow beside the camera. The choice is forgotten when the recording stops, so the next recording asks again.</p>
+<p>Every window and display you pick is remembered until the recording stops, so you can go back and forth between, say, the slides and a shared document:</p>
+<ul>
+  <li>In the full window, click the small arrow beside the camera. Its menu lists everything picked so far: click one to take it again, or pick something new.</li>
+  <li>In the mini window, the same list is in a drawer underneath it.</li>
+</ul>
+<p>The camera and the screenshot keys take the last one you chose. The list is forgotten when the recording stops, so the next recording asks again.</p>
 <p>Because you choose in macOS's own picker, AudioRoute doesn't need Screen Recording permission.</p>
 
 <h3 id="shortcut">Changing the keys</h3>
@@ -53,17 +62,32 @@
   <li><strong>Full screen</strong> (or a double-click) shows it like a video, with play and pause, back and forward 10 seconds, the previous and next image, and a scrubber. The controls fade while it plays and come back when you move the pointer.</li>
   <li>The captions button changes the subtitle's size and how high it sits.</li>
   <li>The <span class="ui">…</span> button (or right-clicking the picture) has <span class="ui">Copy Image</span>, <span class="ui">Show in Finder</span>, and <span class="ui">Delete Screenshot…</span> for one taken by mistake. Deleting asks first, and the screenshot goes to the Trash.</li>
+  <li>The crop button (or <span class="ui">Crop…</span> in the <span class="ui">…</span> menu) opens the screenshot large with a frame to drag. Choose its shape: <span class="ui">Free</span>, <span class="ui">Original</span>, <span class="ui">16:9</span>, <span class="ui">4:3</span> or <span class="ui">Square</span>. The uncropped picture goes to the Trash.</li>
   <li>A screenshot of several displays has a small <span class="ui">1/2</span> button to show each display in turn.</li>
 </ul>
 
+<figure class="shot medium"><a href="img/light/crop.png" class="zoom"><picture><source srcset="img/dark/crop.png" media="(prefers-color-scheme: dark)"><img src="img/light/crop.png" alt="Crop Screenshot: the slide large with a frame and handles to drag, the shapes Free, Original, 16:9, 4:3 and Square above it, its size in pixels, and Cancel and Crop" loading="lazy"></picture></a><figcaption>Cropping a screenshot.</figcaption></figure>
+
 <h2 id="finding">Finding a screenshot</h2>
 <p>Screenshots are marked by small cameras wherever their moment appears: under the waveform, in their own column before the times in the transcript, and beside the nearest point in the notes. Point at a camera to see a preview, and click it to open that screenshot in the Images tab.</p>
+
+<h2 id="add">Adding pictures and moving them</h2>
+<p>Took screenshots with macOS instead, or photos of a whiteboard? Drag pictures from Finder onto a recording in the sidebar, or onto the open recording, and they become its screenshots.</p>
+<ul>
+  <li>Each goes where it was taken in the recording: by the time in a macOS screenshot's name, otherwise by the photo's or the file's date.</li>
+  <li>Pictures from well before or after the recording go at its start, 5 seconds apart, in the order they were taken. One from just before it started or just after it ended (within 15 seconds) goes at that end.</li>
+</ul>
+<p>To move a screenshot to another moment, drag its camera along the timeline, under the waveform or in the Images tab.</p>
+<div class="note"><p>Adding and cropping pictures only work on the Mac that made the recording. On your other Macs they show, and deletes made there follow, but they're changed where they were taken.</p></div>
 
 <h2 id="export">Saving them elsewhere</h2>
 <p>Choose <span class="ui">Share › Export Screenshots…</span> to save a copy of all of a recording's screenshots in a new folder where you choose, named after the recording. Each file is named by how far into the recording it was taken. If you trim the recording, their times move to match.</p>
 
 <h2 id="google-docs">In Google Docs</h2>
 <p>When you <a href="sharing.html#google-docs">save a recording to Google Docs</a>, the screenshots go into the Full notes, under the part of the notes about what was being said when each was taken. Screenshots taken during an advert are left out.</p>
+
+<h2 id="other-macs">On your other Macs</h2>
+<p>If your Macs <a href="other-macs.html">share one library</a>, a recording's screenshots go with it to the shared Mac (a Mac mini, say), and recordings made there show theirs on your other Macs. Recordings sent before get their screenshots too, and a picture still on its way shows once it arrives. Delete a screenshot on one Mac and it's deleted on the other. Update AudioRoute on the shared Mac first, then on your other Macs.</p>
 <footer class="pager"><a class="prev" href="notes.html">← Notes</a><a class="next" href="sharing.html">Saving and sharing →</a></footer>
 </main>
 </div>
